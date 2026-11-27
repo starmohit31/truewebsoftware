@@ -1,0 +1,433 @@
+import { useState } from 'react'
+import { Link } from 'react-router-dom'
+import {
+  Rocket, Code2, Smartphone, Brain, Search, Target, Cloud,
+  CheckCircle2, Star, ChevronLeft, ChevronRight, Phone, Mail, MapPin, Clock,
+  Shield, Zap, Globe, Award, Smile
+} from 'lucide-react'
+
+const services = [
+  {
+    icon: Code2,
+    title: 'Website Development',
+    desc: 'Custom websites, landing pages, and web applications built with modern technologies for maximum performance.',
+    items: ['React & Next.js', 'WordPress & Shopify', 'E-commerce Solutions'],
+  },
+  {
+    icon: Smartphone,
+    title: 'Mobile App Development',
+    desc: 'Native and cross-platform mobile apps for iOS and Android that engage users and drive results.',
+    items: ['React Native', 'Flutter Apps', 'iOS & Android Native'],
+  },
+  {
+    icon: Brain,
+    title: 'AI Marketing Solutions',
+    desc: 'Leverage AI-powered tools and automation to generate leads and convert them into paying customers.',
+    items: ['AI Chatbots', 'Marketing Automation', 'Lead Generation Funnels'],
+  },
+  {
+    icon: Search,
+    title: 'SEO & Content Marketing',
+    desc: 'Rank higher on Google and attract organic traffic with our proven SEO strategies and quality content.',
+    items: ['On-Page & Off-Page SEO', 'Content Strategy', 'Local SEO'],
+  },
+  {
+    icon: Target,
+    title: 'Paid Advertising',
+    desc: 'ROI-focused paid campaigns on Google, Facebook, Instagram and other platforms to maximize your ad spend.',
+    items: ['Google Ads', 'Facebook & Instagram Ads', 'LinkedIn Ads'],
+  },
+  {
+    icon: Cloud,
+    title: 'SaaS Development',
+    desc: 'Build scalable software-as-a-service products from idea to launch with ongoing support and maintenance.',
+    items: ['Custom SaaS Platforms', 'API Development', 'Cloud Solutions'],
+  },
+]
+
+const stats = [
+  { icon: Rocket, value: '500+', label: 'PROJECTS COMPLETED' },
+  { icon: Smile, value: '300+', label: 'HAPPY CLIENTS' },
+  { icon: Globe, value: '15+', label: 'COUNTRIES SERVED' },
+  { icon: Award, value: '10+', label: 'YEARS EXPERIENCE' },
+]
+
+const testimonials = [
+  {
+    text: 'Professional, responsive, and results-driven. TrueWebSoftware delivered our hospital management app on time and within budget. Their ongoing support is fantastic. 5 stars!',
+    name: 'Amit Patel',
+    role: 'Director, HealthCare Plus',
+    location: 'Bangalore, India',
+  },
+  {
+    text: 'They transformed our online presence completely. Leads increased by 3x within 3 months of launching our new website and AI chatbot.',
+    name: 'Priya Sharma',
+    role: 'Founder, StyleNest',
+    location: 'Delhi, India',
+  },
+  {
+    text: 'Best digital partner we have worked with. Transparent communication and real results. Highly recommended for startups.',
+    name: 'Rahul Verma',
+    role: 'CEO, TechVista',
+    location: 'Noida, India',
+  },
+]
+
+const portfolioImages = [
+  'https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&h=400&fit=crop',
+  'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&h=400&fit=crop',
+  'https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600&h=400&fit=crop',
+  'https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?w=600&h=400&fit=crop',
+  'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop',
+  'https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=600&h=400&fit=crop',
+]
+
+export default function Home() {
+  const [form, setForm] = useState({
+    name: '', phone: '', business: '', city: '', problem: '', goal: '', demo: 'Yes - I want a free demo',
+  })
+  const [testimonialIdx, setTestimonialIdx] = useState(0)
+  const [submitted, setSubmitted] = useState(false)
+
+  const handleSubmit = (e) => {
+    e.preventDefault()
+    setSubmitted(true)
+    setTimeout(() => setSubmitted(false), 3500)
+  }
+
+  return (
+    <>
+      {/* HERO */}
+      <section className="relative min-h-[92vh] bg-[#0B1A33] overflow-hidden">
+        {/* Animated background layers (matching original site) */}
+        <div className="absolute inset-0 pointer-events-none overflow-hidden">
+          {/* Expanding circles */}
+          <div className="hero-circle" style={{ width: 320, height: 320, top: '8%', left: '5%', animationDelay: '0s' }} />
+          <div className="hero-circle" style={{ width: 200, height: 200, top: '15%', left: '12%', animationDelay: '2s' }} />
+          <div className="hero-circle" style={{ width: 400, height: 400, bottom: '5%', right: '3%', animationDelay: '1s' }} />
+          <div className="hero-circle" style={{ width: 150, height: 150, top: '40%', right: '20%', animationDelay: '3s' }} />
+
+          {/* Floating particles */}
+          <div className="hero-particle" style={{ top: '20%', left: '15%', animationDelay: '0s' }} />
+          <div className="hero-particle" style={{ top: '35%', left: '40%', animationDelay: '1.5s', width: 4, height: 4 }} />
+          <div className="hero-particle" style={{ top: '60%', left: '25%', animationDelay: '3s' }} />
+          <div className="hero-particle" style={{ top: '25%', right: '30%', animationDelay: '2s', width: 8, height: 8 }} />
+          <div className="hero-particle" style={{ bottom: '30%', right: '15%', animationDelay: '4s' }} />
+          <div className="hero-particle" style={{ top: '70%', left: '55%', animationDelay: '1s', width: 5, height: 5 }} />
+
+          {/* Stars */}
+          <span className="hero-star" style={{ top: '18%', left: '45%', fontSize: 14, animationDelay: '0s' }}>★</span>
+          <span className="hero-star" style={{ top: '50%', left: '8%', fontSize: 10, animationDelay: '1.2s' }}>★</span>
+          <span className="hero-star" style={{ top: '30%', right: '12%', fontSize: 12, animationDelay: '2.5s' }}>★</span>
+
+          {/* Tech icons */}
+          <span className="hero-tech-icon" style={{ top: '12%', right: '8%', fontSize: 28, animationDelay: '0s' }}>⚙</span>
+          <span className="hero-tech-icon" style={{ bottom: '25%', left: '8%', fontSize: 22, animationDelay: '2s' }}>◈</span>
+          <span className="hero-tech-icon" style={{ top: '55%', right: '25%', fontSize: 18, animationDelay: '4s' }}>⬡</span>
+
+          {/* Rocket */}
+          <div className="hero-rocket" style={{ bottom: '18%', right: '12%', width: 70, height: 70 }}>
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-full h-full opacity-60">
+              <path d="M32 4C32 4 20 20 20 36C20 42 24 48 32 52C40 48 44 42 44 36C44 20 32 4 32 4Z" fill="url(#rocketGrad)" stroke="#8fa6bb" strokeWidth="1.5"/>
+              <circle cx="32" cy="28" r="6" fill="#2a5d90"/>
+              <circle cx="32" cy="28" r="3.5" fill="#b8e6ff"/>
+              <path d="M20 40L12 50L22 42Z" fill="#1f4f84"/>
+              <path d="M44 40L52 50L42 42Z" fill="#1f4f84"/>
+              <path d="M28 50L36 50L34 60L30 60Z" fill="#33475c"/>
+              <defs>
+                <linearGradient id="rocketGrad" x1="20" y1="4" x2="44" y2="52">
+                  <stop stopColor="#f8fbff"/>
+                  <stop offset="0.5" stopColor="#d9e7f3"/>
+                  <stop offset="1" stopColor="#b8cde0"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+        </div>
+
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-20 lg:pt-20 lg:pb-24">
+          <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+            <div>
+              <div className="inline-flex items-center gap-2 px-4 py-1.5 mb-7 rounded-full border border-orange-500/40 bg-orange-500/10 text-orange-400 text-xs font-semibold tracking-wide uppercase">
+                <Rocket className="w-3.5 h-3.5" />
+                AI-Powered Marketing Solutions
+              </div>
+
+              <h1 className="text-4xl sm:text-5xl lg:text-[3.4rem] font-bold text-white leading-[1.15] mb-6">
+                Grow Your Business with{' '}
+                <span className="text-orange-400">Smart Digital Marketing</span>
+              </h1>
+
+              <p className="text-base sm:text-lg text-white/65 mb-8 max-w-md leading-relaxed">
+                Get more leads, more customers, and more revenue with our AI-driven marketing strategies. We help small businesses achieve big results with affordable & result-driven solutions.
+              </p>
+
+              <div className="grid grid-cols-2 gap-3 max-w-md">
+                {['10+ Years Experience', 'AI Lead Generation', 'Website & App Dev', 'SEO & Paid Ads'].map((item) => (
+                  <div key={item} className="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl bg-white/[0.06] border border-white/10 text-[13px] text-white/80">
+                    <CheckCircle2 className="w-4 h-4 text-orange-400 shrink-0" />
+                    {item}
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="relative">
+              <div className="bg-[#13253F]/90 backdrop-blur-xl border border-white/10 rounded-2xl overflow-hidden shadow-2xl">
+                <div className="h-1.5 bg-gradient-to-r from-orange-500 to-orange-400" />
+                <div className="p-6 sm:p-7">
+                  <div className="flex justify-center mb-4">
+                    <span className="inline-flex items-center gap-1.5 px-3 py-1 text-[11px] font-bold uppercase tracking-wide rounded-full bg-red-500 text-white">
+                      Limited Time Offer! · Ends Soon
+                    </span>
+                  </div>
+                  <h2 className="text-2xl font-bold text-white text-center mb-1">Get More Leads with AI</h2>
+                  <p className="text-sm text-white/55 text-center mb-5">
+                    Fill the form and get a <span className="text-orange-400 font-semibold">FREE</span> AI marketing demo for your business
+                  </p>
+                  <div className="flex justify-center gap-5 text-xs text-white/45 mb-5">
+                    <span className="flex items-center gap-1"><CheckCircle2 className="w-3.5 h-3.5 text-green-400" /> Free</span>
+                    <span className="flex items-center gap-1"><CheckCircle2 className="w-3.5 h-3.5 text-green-400" /> No Obligation</span>
+                    <span className="flex items-center gap-1"><CheckCircle2 className="w-3.5 h-3.5 text-green-400" /> Quick Response</span>
+                  </div>
+
+                  {submitted ? (
+                    <div className="text-center py-12">
+                      <CheckCircle2 className="w-14 h-14 text-green-400 mx-auto mb-3" />
+                      <p className="text-white font-semibold text-lg">Thank you!</p>
+                      <p className="text-white/60 text-sm mt-1">We will contact you within 2 hours.</p>
+                    </div>
+                  ) : (
+                    <form onSubmit={handleSubmit} className="space-y-3">
+                      <div className="grid grid-cols-2 gap-3">
+                        <input required placeholder="Full Name" className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white placeholder:text-white/35 text-sm focus:outline-none focus:border-orange-500 transition" value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} />
+                        <input required type="tel" placeholder="Phone Number" className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white placeholder:text-white/35 text-sm focus:outline-none focus:border-orange-500 transition" value={form.phone} onChange={(e) => setForm({ ...form, phone: e.target.value })} />
+                      </div>
+                      <div className="grid grid-cols-2 gap-3">
+                        <select className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white/60 text-sm focus:outline-none focus:border-orange-500" value={form.business} onChange={(e) => setForm({ ...form, business: e.target.value })}>
+                          <option value="">Select Business Type</option>
+                          <option>Startup</option>
+                          <option>SME</option>
+                          <option>E-commerce</option>
+                          <option>Service Business</option>
+                          <option>Other</option>
+                        </select>
+                        <input placeholder="City" className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white placeholder:text-white/35 text-sm focus:outline-none focus:border-orange-500 transition" value={form.city} onChange={(e) => setForm({ ...form, city: e.target.value })} />
+                      </div>
+                      <div className="grid grid-cols-2 gap-3">
+                        <select className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white/60 text-sm focus:outline-none focus:border-orange-500" value={form.problem} onChange={(e) => setForm({ ...form, problem: e.target.value })}>
+                          <option value="">Select Your Main Problem</option>
+                          <option>Not enough leads</option>
+                          <option>Website not converting</option>
+                          <option>High ad cost</option>
+                          <option>No online presence</option>
+                        </select>
+                        <select className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white/60 text-sm focus:outline-none focus:border-orange-500" value={form.goal} onChange={(e) => setForm({ ...form, goal: e.target.value })}>
+                          <option value="">Select Your Goal</option>
+                          <option>More leads</option>
+                          <option>More sales</option>
+                          <option>Brand awareness</option>
+                          <option>App / Website</option>
+                        </select>
+                      </div>
+                      <select className="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-white/60 text-sm focus:outline-none focus:border-orange-500" value={form.demo} onChange={(e) => setForm({ ...form, demo: e.target.value })}>
+                        <option>Yes - I want a free demo</option>
+                        <option>Just exploring</option>
+                        <option>Need pricing first</option>
+                      </select>
+                      <button type="submit" className="w-full mt-1 py-3.5 rounded-xl bg-orange-500 hover:bg-orange-600 text-white font-semibold text-sm shadow-lg shadow-orange-500/30 transition-all">
+                        CLAIM YOUR FREE DEMO NOW →
+                      </button>
+                      <div className="flex justify-center gap-4 text-[11px] text-white/35 pt-1">
+                        <span className="flex items-center gap-1"><Shield className="w-3 h-3" /> 100% Secure</span>
+                        <span className="flex items-center gap-1"><Zap className="w-3 h-3" /> No Spam</span>
+                        <span className="flex items-center gap-1"><Clock className="w-3 h-3" /> Respond in 2 hrs</span>
+                      </div>
+                    </form>
+                  )}
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* WHO WE ARE */}
+      <section id="about" className="py-20 bg-[#F8FAFC]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-14">
+            <span className="inline-block px-5 py-1.5 mb-4 text-xs font-bold tracking-wider uppercase rounded-full bg-orange-500 text-white">ABOUT US</span>
+            <h2 className="text-3xl sm:text-4xl font-bold text-[#0B1A33] mb-2">Who We Are</h2>
+            <p className="text-slate-500">Your trusted partner for digital growth</p>
+          </div>
+          <div className="grid lg:grid-cols-2 gap-12 items-center reveal">
+            <div>
+              <h3 className="text-2xl font-bold text-[#0B1A33] mb-4 relative inline-block">
+                10+ Years of Digital Excellence
+                <span className="absolute -bottom-1.5 left-0 w-14 h-[3px] bg-orange-500 rounded-full" />
+              </h3>
+              <p className="text-slate-600 mb-4 leading-relaxed text-[15px]">
+                TrueWebSoftware is a leading digital marketing and development agency based in Noida, India. We specialize in helping small businesses and startups achieve remarkable growth through AI-powered marketing strategies, custom software development, and result-driven solutions.
+              </p>
+              <p className="text-slate-600 mb-6 leading-relaxed text-[15px]">
+                Our team of experts combines creativity with cutting-edge technology to deliver websites, mobile apps, SaaS products, and marketing campaigns that actually convert. We don't just drive traffic – we generate real leads and paying customers.
+              </p>
+              <div className="grid grid-cols-2 gap-3 mb-8">
+                {['100% Customized Solutions', 'Affordable for Startups', 'Result-Driven Approach', '24/7 Support'].map((item) => (
+                  <div key={item} className="flex items-center gap-2 px-3 py-2.5 rounded-xl bg-white border border-slate-100 text-sm text-slate-700 shadow-sm">
+                    <CheckCircle2 className="w-4 h-4 text-orange-500 shrink-0" />
+                    {item}
+                  </div>
+                ))}
+              </div>
+              <Link to="/services" className="inline-flex items-center px-6 py-2.5 rounded-full bg-orange-500 hover:bg-orange-600 text-white text-sm font-semibold transition">
+                OUR SERVICES
+              </Link>
+            </div>
+            <div className="grid grid-cols-2 gap-4">
+              {stats.map((s) => (
+                <div key={s.label} className="bg-white rounded-2xl p-6 shadow-[0_4px_20px_rgba(0,0,0,0.04)] border border-slate-100/80 text-center hover:shadow-md transition-shadow card-hover reveal">
+                  <s.icon className="w-8 h-8 text-orange-500 mx-auto mb-3" strokeWidth={1.5} />
+                  <div className="text-3xl font-bold text-[#0B1A33] mb-1">{s.value}</div>
+                  <div className="text-[11px] font-semibold text-slate-400 uppercase tracking-wider">{s.label}</div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* SERVICES */}
+      <section id="services" className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-14">
+            <h2 className="text-3xl sm:text-4xl font-bold text-[#0B1A33] mb-2">What We Offer</h2>
+            <p className="text-slate-500">Comprehensive digital solutions for your business growth</p>
+          </div>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {services.map((s) => (
+              <div key={s.title} className="group relative bg-white rounded-2xl p-7 border border-slate-100 shadow-sm hover:shadow-xl hover:border-orange-100 transition-all duration-300 overflow-hidden card-hover reveal">
+                <div className="absolute -top-6 -right-6 w-28 h-28 rounded-full bg-orange-50 group-hover:bg-orange-100/80 transition-colors" />
+                <div className="relative">
+                  <div className="w-12 h-12 rounded-xl bg-orange-500 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform shadow-md shadow-orange-500/20">
+                    <s.icon className="w-6 h-6 text-white" />
+                  </div>
+                  <h3 className="text-lg font-bold text-[#0B1A33] mb-2">{s.title}</h3>
+                  <p className="text-sm text-slate-500 mb-4 leading-relaxed">{s.desc}</p>
+                  <ul className="space-y-1.5">
+                    {s.items.map((item) => (
+                      <li key={item} className="flex items-center gap-2 text-sm text-slate-600">
+                        <span className="text-orange-500 font-medium">→</span> {item}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* PORTFOLIO */}
+      <section id="portfolio" className="py-20 bg-[#0B1A33]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-14">
+            <span className="inline-block px-5 py-1.5 mb-4 text-xs font-bold tracking-wider uppercase rounded-full border border-orange-500/50 text-orange-400">PORTFOLIO</span>
+            <h2 className="text-3xl sm:text-4xl font-bold text-white mb-2">Our Recent Work</h2>
+            <p className="text-white/50">Check out some of our successful projects</p>
+          </div>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            {portfolioImages.map((src, i) => (
+              <div key={i} className="group relative overflow-hidden rounded-2xl aspect-[4/3] reveal card-hover">
+                <img src={src} alt={`Project ${i + 1}`} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0B1A33]/70 via-transparent to-transparent opacity-60 group-hover:opacity-90 transition-opacity" />
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* TESTIMONIALS */}
+      <section id="testimonials" className="py-20 bg-[#F8FAFC]">
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <span className="inline-block px-5 py-1.5 mb-4 text-xs font-bold tracking-wider uppercase rounded-full bg-orange-500 text-white">TESTIMONIALS</span>
+            <h2 className="text-3xl sm:text-4xl font-bold text-[#0B1A33] mb-2">What Our Clients Say</h2>
+            <p className="text-slate-500 text-sm">Don't just take our word for it. Here's what our happy clients have to say about working with us.</p>
+          </div>
+          <div className="relative bg-white rounded-3xl p-8 sm:p-10 shadow-lg border border-slate-100 reveal">
+            <div className="text-7xl text-orange-100 font-serif leading-none absolute top-5 left-7 select-none">"</div>
+            <p className="text-lg text-slate-700 leading-relaxed mb-6 relative z-10 pt-6">{testimonials[testimonialIdx].text}</p>
+            <div className="flex items-center gap-1 mb-5">
+              {[...Array(5)].map((_, i) => (
+                <Star key={i} className="w-5 h-5 text-orange-400 fill-orange-400" />
+              ))}
+            </div>
+            <div className="flex items-center gap-3">
+              <div className="w-12 h-12 rounded-full bg-orange-100 flex items-center justify-center text-orange-600 font-bold text-lg border-2 border-orange-200">
+                {testimonials[testimonialIdx].name.charAt(0)}
+              </div>
+              <div>
+                <div className="font-semibold text-[#0B1A33]">{testimonials[testimonialIdx].name}</div>
+                <div className="text-sm text-slate-500">{testimonials[testimonialIdx].role}</div>
+                <div className="text-xs text-slate-400 flex items-center gap-1 mt-0.5">
+                  <MapPin className="w-3 h-3" /> {testimonials[testimonialIdx].location}
+                </div>
+              </div>
+            </div>
+            <div className="flex items-center justify-between mt-8">
+              <button onClick={() => setTestimonialIdx((i) => (i === 0 ? testimonials.length - 1 : i - 1))} className="w-10 h-10 rounded-full bg-orange-500 text-white flex items-center justify-center hover:bg-orange-600 transition shadow-md">
+                <ChevronLeft className="w-5 h-5" />
+              </button>
+              <div className="flex gap-2">
+                {testimonials.map((_, i) => (
+                  <button key={i} onClick={() => setTestimonialIdx(i)} className={`w-2.5 h-2.5 rounded-full transition-colors ${i === testimonialIdx ? 'bg-orange-500' : 'bg-slate-300'}`} />
+                ))}
+              </div>
+              <button onClick={() => setTestimonialIdx((i) => (i === testimonials.length - 1 ? 0 : i + 1))} className="w-10 h-10 rounded-full bg-orange-500 text-white flex items-center justify-center hover:bg-orange-600 transition shadow-md">
+                <ChevronRight className="w-5 h-5" />
+              </button>
+            </div>
+          </div>
+          <div className="flex flex-wrap justify-center gap-3 mt-10">
+            <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-slate-200 text-sm font-medium text-slate-700 shadow-sm">
+              <Shield className="w-4 h-4 text-orange-500" /> 500+ Happy Clients
+            </div>
+            <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-slate-200 text-sm font-medium text-slate-700 shadow-sm">
+              <Star className="w-4 h-4 text-orange-500" /> 4.9/5 Average Rating
+            </div>
+            <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-slate-200 text-sm font-medium text-slate-700 shadow-sm">
+              <Globe className="w-4 h-4 text-orange-500" /> Pan India Service
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* CONTACT INFO */}
+      <section id="contact" className="py-16 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {[
+              { icon: Phone, title: 'Phone', value: '+91 80902 12521', href: 'tel:+918090212521' },
+              { icon: Mail, title: 'Email', value: 'truewebsoftwareinn@gmail.com', href: 'mailto:truewebsoftwareinn@gmail.com' },
+              { icon: MapPin, title: 'Location', value: 'Noida, Uttar Pradesh\nIndia – 201301' },
+              { icon: Clock, title: 'Working Hours', value: 'Mon – Sat: 10:00 AM – 7:00 PM\nSunday: Closed' },
+            ].map((c) => (
+              <div key={c.title} className="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm text-center hover:shadow-md transition-shadow card-hover reveal">
+                <div className="w-12 h-12 rounded-xl bg-orange-500 flex items-center justify-center mx-auto mb-4 shadow-md shadow-orange-500/20">
+                  <c.icon className="w-5 h-5 text-white" />
+                </div>
+                <h4 className="font-semibold text-[#0B1A33] mb-1">{c.title}</h4>
+                {c.href ? (
+                  <a href={c.href} className="text-sm text-slate-500 hover:text-orange-500 whitespace-pre-line">{c.value}</a>
+                ) : (
+                  <p className="text-sm text-slate-500 whitespace-pre-line">{c.value}</p>
+                )}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+    </>
+  )
+}
