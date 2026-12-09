@@ -1,0 +1,31 @@
+import { Routes, Route } from 'react-router-dom'
+import MainLayout from './layouts/MainLayout'
+import Home from './pages/Home'
+import About from './pages/About'
+import Services from './pages/Services'
+import Portfolio from './pages/Portfolio'
+import Contact from './pages/Contact'
+import Career from './pages/Career'
+import Blog from './pages/Blog'
+import ServiceDetail from './pages/ServiceDetail'
+import Testimonials from './pages/Testimonials'
+
+function App() {
+  return (
+    <Routes>
+      <Route path="/" element={<MainLayout />}>
+        <Route index element={<Home />} />
+        <Route path="about" element={<About />} />
+        <Route path="services" element={<Services />} />
+        <Route path="services/:slug" element={<ServiceDetail />} />
+        <Route path="portfolio" element={<Portfolio />} />
+        <Route path="testimonials" element={<Testimonials />} />
+        <Route path="contact" element={<Contact />} />
+        <Route path="career" element={<Career />} />
+        <Route path="blog" element={<Blog />} />
+      </Route>
+    </Routes>
+  )
+}
+
+export default App
