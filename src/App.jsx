@@ -1,3 +1,4 @@
+
 import { Routes, Route } from 'react-router-dom'
 import MainLayout from './layouts/MainLayout'
 import Home from './pages/Home'
@@ -9,6 +10,7 @@ import Career from './pages/Career'
 import Blog from './pages/Blog'
 import ServiceDetail from './pages/ServiceDetail'
 import Testimonials from './pages/Testimonials'
+import NotFound from './pages/NotFound'
 
 function App() {
   return (
@@ -23,6 +25,7 @@ function App() {
         <Route path="contact" element={<Contact />} />
         <Route path="career" element={<Career />} />
         <Route path="blog" element={<Blog />} />
+        <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>
   )
