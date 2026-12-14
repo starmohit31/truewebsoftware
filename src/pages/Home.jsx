@@ -7,6 +7,13 @@ import {
   CheckCircle2, Star, ChevronLeft, ChevronRight, Phone, Mail, MapPin, Clock,
   Shield, Zap, Globe, Award, Smile
 } from 'lucide-react'
+import bebobImage from '../assets/images/bebob.png'
+import myServicesImage from '../assets/images/myservicesuae.png'
+import lolsExportImage from '../assets/images/lolsexport.png'
+import alRayahImage from '../assets/images/alrayah.png'
+import valkyrieImage from '../assets/images/valkyrie.png'
+import tropicoolImage from '../assets/images/tropicoolhire.png'
+import litAdvisoryImage from '../assets/images/litadvisorygroup.png'
 
 const services = [
   {
@@ -62,12 +69,48 @@ const stats = [
 
 
 const portfolioImages = [
-  'https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&h=400&fit=crop',
-  'https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&h=400&fit=crop',
-  'https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600&h=400&fit=crop',
-  'https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?w=600&h=400&fit=crop',
-  'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop',
-  'https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=600&h=400&fit=crop',
+  {
+    title: 'BeBoB Design',
+    category: 'Website',
+    image: bebobImage,
+    link: 'https://bebob.eu/',
+  },
+  {
+    title: 'My Services UAE',
+    category: 'Website',
+    image: myServicesImage,
+    link: 'https://myservicesuae.com/',
+  },
+  {
+    title: 'LOLs Export',
+    category: 'Website',
+    image: lolsExportImage,
+    link: 'https://www.lolsexport.com/',
+  },
+  {
+    title: 'Al Rayah',
+    category: 'Website',
+    image: alRayahImage,
+    link: 'https://alrayah.ae/',
+  },
+  {
+    title: 'Valkyrie',
+    category: 'Website',
+    image: valkyrieImage,
+    link: 'https://valkyrie.ae/',
+  },
+  {
+    title: 'Tropicool Hire',
+    category: 'Website',
+    image: tropicoolImage,
+    link: 'https://www.tropicoolhire.com.au/',
+  },
+  // {
+  //   title: 'Lit Advisory Group',
+  //   category: 'Website',
+  //   image: litAdvisoryImage,
+  //   link: 'https://litadvisorygroup.com/',
+  // },
 ]
 
 export default function Home() {
@@ -317,23 +360,57 @@ export default function Home() {
       </section>
 
       {/* PORTFOLIO */}
+
       <section id="portfolio" className="py-20 bg-[#0B1A33]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-14">
-            <span className="inline-block px-5 py-1.5 mb-4 text-xs font-bold tracking-wider uppercase rounded-xl border border-orange-500/50 text-orange-400">PORTFOLIO</span>
-            <h2 className="text-3xl sm:text-4xl font-bold text-white mb-2">Our Recent Work</h2>
-            <p className="text-white/50">Check out some of our successful projects</p>
+            <span className="inline-block px-5 py-1.5 mb-4 text-xs font-bold tracking-wider uppercase rounded-xl border border-orange-500/50 text-orange-400">
+              PORTFOLIO
+            </span>
+
+            <h2 className="text-3xl sm:text-4xl font-bold text-white mb-2">
+              Our Recent Work
+            </h2>
+
+            <p className="text-white/50">
+              Check out some of our successful projects
+            </p>
           </div>
+
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            {portfolioImages.map((src, i) => (
-              <div key={i} className="group relative overflow-hidden rounded-2xl aspect-[4/3] reveal card-hover">
-                <img src={src} alt={`Project ${i + 1}`} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#0B1A33]/70 via-transparent to-transparent opacity-60 group-hover:opacity-90 transition-opacity" />
-              </div>
+            {portfolioImages.map((project) => (
+              <a
+                key={project.title}
+                href={project.link || undefined}
+                target={project.link ? '_blank' : undefined}
+                rel={project.link ? 'noopener noreferrer' : undefined}
+                onClick={!project.link ? (e) => e.preventDefault() : undefined}
+                className={`group relative overflow-hidden rounded-2xl aspect-[4/3] reveal card-hover block ${project.link ? 'cursor-pointer' : 'cursor-default'
+                  }`}
+              >
+                <img
+                  src={project.image}
+                  alt={project.title}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0B1A33]/90 via-transparent to-transparent opacity-60 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-5">
+                  <h3 className="text-white font-bold text-lg">
+                    {project.title}
+                  </h3>
+
+                  {project.link && (
+                    <span className="text-orange-400 text-sm mt-2 opacity-0 group-hover:opacity-100 transition-opacity">
+                      Visit Website →
+                    </span>
+                  )}
+                </div>
+              </a>
             ))}
           </div>
         </div>
       </section>
+
 
       {/* TESTIMONIALS */}
       <section id="testimonials" className="py-20 bg-[#F8FAFC]">
