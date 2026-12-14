@@ -9,6 +9,8 @@ import {
   ArrowRight,
   Sparkles,
   Headphones,
+  Plus,
+  LogOut,
 } from 'lucide-react'
 
 const services = [
@@ -40,11 +42,24 @@ const serviceResponses = {
     'We create and manage performance-focused advertising campaigns across Google Ads and social platforms to help businesses reach potential customers.',
 }
 
+const getWelcomeMessages = () => [
+  {
+    id: Date.now(),
+    sender: 'bot',
+    text: 'Hi there! 👋 Welcome to True Web Software.',
+  },
+  {
+    id: Date.now() + 1,
+    sender: 'bot',
+    text: 'What are you looking for today? Select a service below or type your question.',
+  },
+]
+
 const getReply = (message) => {
-  const text = message.toLowerCase()
+  const text = message.toLowerCase().trim()
 
   const selectedService = services.find(
-    (service) => text === service.toLowerCase()
+    (service) => service.toLowerCase() === text
   )
 
   if (selectedService) {
@@ -75,22 +90,10 @@ export default function Chatbot() {
   const [input, setInput] = useState('')
   const [isTyping, setIsTyping] = useState(false)
   const [selectedService, setSelectedService] = useState(null)
-
-  const [messages, setMessages] = useState([
-    {
-      id: 1,
-      sender: 'bot',
-      text: 'Hi there! 👋 Welcome to True Web Software.',
-    },
-    {
-      id: 2,
-      sender: 'bot',
-      text: 'What are you looking for today? Select a service below or type your question.',
-    },
-  ])
+  const [messages, setMessages] = useState(getWelcomeMessages)
 
   const messagesEndRef = useRef(null)
-  const timersRef = useRef([])
+  const timerRef = useRef(null)
 
   useEffect(() => {
     messagesEndRef.current?.scrollIntoView({
@@ -101,9 +104,20 @@ export default function Chatbot() {
 
   useEffect(() => {
     return () => {
-      timersRef.current.forEach(clearTimeout)
+      if (timerRef.current) {
+        clearTimeout(timerRef.current)
+      }
     }
   }, [])
+
+  const clearPendingReply = () => {
+    if (timerRef.current) {
+      clearTimeout(timerRef.current)
+      timerRef.current = null
+    }
+
+    setIsTyping(false)
+  }
 
   const sendMessage = (value) => {
     const text = value.trim()
@@ -130,7 +144,7 @@ export default function Chatbot() {
     setInput('')
     setIsTyping(true)
 
-    const timer = setTimeout(() => {
+    timerRef.current = setTimeout(() => {
       setMessages((prev) => [
         ...prev,
         {
@@ -141,9 +155,8 @@ export default function Chatbot() {
       ])
 
       setIsTyping(false)
+      timerRef.current = null
     }, 650)
-
-    timersRef.current.push(timer)
   }
 
   const handleSubmit = (e) => {
@@ -151,76 +164,110 @@ export default function Chatbot() {
     sendMessage(input)
   }
 
-  const resetChat = () => {
-    timersRef.current.forEach(clearTimeout)
-    timersRef.current = []
+  // Start a completely new conversation
+  const handleNewChat = () => {
+    clearPendingReply()
+    setMessages(getWelcomeMessages())
+    setSelectedService(null)
+    setInput('')
+  }
+
+  // End the current conversation without hiding the popup
+  const handleExitChat = () => {
+    clearPendingReply()
+    setInput('')
+    setSelectedService(null)
 
     setMessages([
       {
         id: Date.now(),
         sender: 'bot',
-        text: 'Hi there! 👋 Welcome to True Web Software.',
+        text: 'Your chat session has ended. 👋',
       },
       {
         id: Date.now() + 1,
         sender: 'bot',
-        text: 'What are you looking for today? Select a service below or type your question.',
+        text: 'Thank you for contacting True Web Software. Start a new chat whenever you need assistance.',
       },
     ])
-
-    setSelectedService(null)
-    setInput('')
-    setIsTyping(false)
   }
 
   return (
     <div className="fixed bottom-24 right-4 z-[10000] sm:right-6">
+
       {/* Chat Window */}
       {isOpen && (
         <div className="absolute bottom-[76px] right-0 flex h-[min(620px,calc(100dvh-230px))] min-h-[380px] w-[calc(100vw-32px)] max-w-[440px] flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-[0_20px_70px_rgba(15,23,42,0.22)] sm:rounded-[24px]">
 
           {/* Header */}
-          <div className="relative overflow-hidden bg-[#101B35] px-5 py-5 text-white">
+          <div className="relative overflow-hidden bg-[#101B35] px-4 py-4 text-white sm:px-5">
             <div className="absolute -right-10 -top-16 h-40 w-40 rounded-full bg-orange-500/10 blur-2xl" />
 
-            <div className="relative flex items-center justify-between gap-3">
-              <div className="flex items-center gap-3">
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-orange-500 shadow-lg shadow-orange-500/20">
-                  <Bot size={25} className="text-white" />
+            <div className="relative flex items-center justify-between gap-2">
+
+              {/* Brand */}
+              <div className="flex min-w-0 items-center gap-3">
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-orange-500 shadow-lg shadow-orange-500/20">
+                  <Bot size={24} />
                 </div>
 
-                <div>
-                  <h3 className="text-base font-bold tracking-tight">
-                    TrueWeb Assistant
+                <div className="min-w-0">
+                  <h3 className="truncate text-sm font-bold tracking-tight sm:text-base">
+                    TWS Assistant
                   </h3>
 
                   <div className="mt-1 flex items-center gap-1.5">
                     <span className="h-2 w-2 rounded-full bg-green-400" />
-                    <span className="text-xs text-slate-300">
+                    <span className="text-[11px] text-slate-300">
                       Online · Ready to help
                     </span>
                   </div>
                 </div>
               </div>
 
-              <button
-                type="button"
-                onClick={() => setIsOpen(false)}
-                aria-label="Close chatbot"
-                className="flex h-9 w-9 items-center justify-center rounded-xl text-slate-300 transition hover:bg-white/10 hover:text-white"
-              >
-                <X size={20} />
-              </button>
+              {/* New Chat & Exit */}
+              <div className="flex shrink-0 items-center gap-1.5">
+                <button
+                  type="button"
+                  onClick={handleNewChat}
+                  title="Start a new chat"
+                  disabled={isTyping}
+                  className="flex h-9 items-center gap-1 rounded-lg border border-white/15 px-2 text-xs font-medium text-slate-200 transition hover:bg-white/10 disabled:cursor-not-allowed disabled:opacity-40 sm:gap-1.5 sm:px-3"
+                >
+                  <Plus size={15} />
+                  <span>New Chat</span>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={handleExitChat}
+                  title="Exit current chat"
+                  aria-label="Exit current chat"
+                  className="flex h-9 w-9 items-center justify-center rounded-lg text-slate-300 transition hover:bg-red-500/15 hover:text-red-400"
+                >
+                  <LogOut size={18} />
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => setIsOpen(false)}
+                  title="Close chatbot"
+                  aria-label="Close chatbot"
+                  className="flex h-9 w-9 items-center justify-center rounded-lg text-slate-300 transition hover:bg-white/10 hover:text-white"
+                >
+                  <X size={19} />
+                </button>
+              </div>
             </div>
 
-            <div className="relative mt-4 flex items-center gap-2 text-xs text-slate-300">
-              <Sparkles size={14} className="text-orange-400" />
+            <div className="relative mt-3 flex items-center gap-2 text-[11px] text-slate-300">
+              <Sparkles size={13} className="text-orange-400" />
               Your digital growth partner
             </div>
           </div>
 
-          {/* Messages */}
-          <div className="flex-1 space-y-4 overflow-y-auto bg-[#F7F8FC] px-4 py-5 sm:px-5">
+          {/* Messages Area */}
+          <div className="flex-1 space-y-4 overflow-y-auto bg-[#F7F8FC] px-3 py-5 sm:px-5">
 
             {messages.map((message) => {
               const isBot = message.sender === 'bot'
@@ -228,7 +275,7 @@ export default function Chatbot() {
               return (
                 <div
                   key={message.id}
-                  className={`flex items-end gap-2.5 ${
+                  className={`flex items-end gap-2 ${
                     isBot ? 'justify-start' : 'justify-end'
                   }`}
                 >
@@ -259,7 +306,7 @@ export default function Chatbot() {
 
             {/* Typing Indicator */}
             {isTyping && (
-              <div className="flex items-end gap-2.5">
+              <div className="flex items-end gap-2">
                 <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-[#101B35] text-orange-400">
                   <Bot size={17} />
                 </div>
@@ -272,9 +319,9 @@ export default function Chatbot() {
               </div>
             )}
 
-            {/* Services */}
+            {/* Service Options */}
             {!selectedService && (
-              <div className="ml-10">
+              <div className="ml-9 sm:ml-10">
                 <div className="mb-2 flex items-center gap-2">
                   <Headphones size={14} className="text-orange-500" />
                   <p className="text-xs font-semibold uppercase tracking-wider text-slate-500">
@@ -306,8 +353,8 @@ export default function Chatbot() {
             <div ref={messagesEndRef} />
           </div>
 
-          {/* Input */}
-          <div className="border-t border-slate-100 bg-white px-4 py-4 sm:px-5">
+          {/* Footer & Input */}
+          <div className="border-t border-slate-100 bg-white px-3 py-3 sm:px-5 sm:py-4">
             <form
               onSubmit={handleSubmit}
               className="flex items-center gap-2 rounded-xl border border-slate-200 bg-slate-50 p-1.5 transition focus-within:border-orange-300 focus-within:ring-2 focus-within:ring-orange-100"
@@ -331,19 +378,10 @@ export default function Chatbot() {
               </button>
             </form>
 
-            <div className="mt-3 flex items-center justify-between">
+            <div className="mt-3 flex items-center justify-center">
               <p className="text-[10px] text-slate-400">
                 Powered by True Web Software
               </p>
-
-              <button
-                type="button"
-                onClick={resetChat}
-                disabled={isTyping}
-                className="text-[11px] font-medium text-slate-400 transition hover:text-orange-500 disabled:opacity-40"
-              >
-                Restart chat
-              </button>
             </div>
           </div>
         </div>
