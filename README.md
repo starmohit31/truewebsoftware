@@ -1,6 +1,6 @@
 # TrueWebSoftware
 
-A complete multi-page React.js + Tailwind CSS recreation of [truewebsoftware.in](https://www.truewebsoftware.in/).
+A complete multi-page React.js + Tailwind CSS recreation of [TrueWebSoftware.in](https://www.TrueWebSoftware.in/).
 
 ## Tech Stack
 
@@ -73,7 +73,7 @@ Open http://localhost:5173
 
 - Contact and lead forms work on the frontend only (validation + success state). Backend integration is required for real submissions.
 - Images are loaded from Unsplash (publicly accessible).
-- Design closely matches the original dark-navy + orange theme, spacing, and section structure of truewebsoftware.in.
+- Design closely matches the original dark-navy + orange theme, spacing, and section structure of TrueWebSoftware.in.
 - Fully responsive (mobile, tablet, desktop).
 - Floating WhatsApp button included.
 

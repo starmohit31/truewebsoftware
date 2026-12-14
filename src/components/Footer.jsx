@@ -12,7 +12,7 @@ export default function Footer() {
                         <div className="flex items-center">
                             <img
                                 src="/truewebsoftware/logo.png"
-                                alt="TrueWebSoftware"
+                                alt="truewebsoftware"
                                 className="h-20 w-auto object-contain"
                             />
                         </div>
@@ -21,7 +21,7 @@ export default function Footer() {
                             Your trusted partner for digital marketing, website development, and AI-powered solutions that help businesses build a stronger online presence and achieve sustainable growth.
                         </p>
                         {/* <div className="flex gap-3">
-              <a href="https://www.facebook.com/truewebsoftwarenoida/" target="_blank" rel="noreferrer" className="w-9 h-9 rounded-lg bg-white/5 hover:bg-orange-500 flex items-center justify-center transition-colors">
+              <a href="https://www.facebook.com/TrueWebSoftwarenoida/" target="_blank" rel="noreferrer" className="w-9 h-9 rounded-lg bg-white/5 hover:bg-orange-500 flex items-center justify-center transition-colors">
                 <Facebook className="w-4 h-4" />
               </a>
               <a href="#" className="w-9 h-9 rounded-lg bg-white/5 hover:bg-orange-500 flex items-center justify-center transition-colors">
@@ -110,7 +110,7 @@ export default function Footer() {
 
             <div className="border-t border-white/10 text-center">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-white/50">
-                    <p>© 2026 TrueWebSoftware. All Rights Reserved. | Made with ❤️ in India</p>
+                    <p>© 2026 True Web Software. All Rights Reserved. | Made with ❤️ in India</p>
                 </div>
             </div>
         </footer>

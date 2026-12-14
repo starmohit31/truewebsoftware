@@ -32,7 +32,7 @@ export default function Testimonials() {
                 What Our Clients <span className="text-orange-400">Say</span>
               </>
             }
-            subtitle="The experiences shared by clients who have worked with TrueWebSoftware."
+            subtitle="The experiences shared by clients who have worked with True Web Software."
             light
           />
         </div>

@@ -46,7 +46,7 @@ export default function Career() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
           <SectionTitle
-            title="Why Work With TrueWebSoftware?"
+            title="Why Work With True Web Software?"
             subtitle="Discover an environment where ideas, collaboration and continuous learning come together."
           />
 

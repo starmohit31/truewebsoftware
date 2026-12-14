@@ -1,3 +1,4 @@
+
 import {
   Code2, Smartphone, Brain, Search, Target, Cloud, Globe, ShoppingCart,
   Layout, Layers, Workflow, Bot, MessageSquare, Users, BarChart3, MapPin,
@@ -19,7 +20,7 @@ export const services = [
     desc: 'Get a professional, responsive website built around your business goals. We develop custom websites, e-commerce stores and web applications using modern technologies.',
     eyebrow: 'Web experiences designed around your business goals',
     headline: 'Website Development That Turns Visitors Into Customers.',
-    intro: 'Your website is more than an online presence. It is an important part of how customers discover your business, understand your services and decide whether to work with you. At TrueWebSoftware, we build custom websites that combine clear messaging, intuitive navigation and responsive design to create meaningful digital experiences.',
+    intro: 'Your website is more than an online presence. It is an important part of how customers discover your business, understand your services and decide whether to work with you. At True Web Software, we build custom websites that combine clear messaging, intuitive navigation and responsive design to create meaningful digital experiences.',
     intro2: 'Whether you need a business website, a conversion-focused landing page or a feature-rich e-commerce platform, our website development approach focuses on usability, performance, maintainable code and search engine-friendly foundations.',
     outcomes: [
       'A professional and credible online presence',
@@ -72,8 +73,8 @@ export const services = [
       ['Can you redesign my existing website?', 'Yes. We can review your existing website, understand what needs improvement and plan a redesign covering its structure, appearance, usability and functionality.'],
       ['Do you consider SEO during website development?', 'Yes. We consider important technical foundations such as responsive layouts, page structure, navigation, metadata implementation and website performance during development.'],
     ],
-    metaTitle: 'Website Development Company in Noida | TrueWebSoftware',
-    metaDescription: 'Looking for website development services in Noida? TrueWebSoftware builds custom business websites, WordPress sites, Shopify stores and React applications.'
+    metaTitle: 'Website Development Company in Noida | True Web Software',
+    metaDescription: 'Looking for website development services in Noida? True Web Software builds custom business websites, WordPress sites, Shopify stores and React applications.'
   },
 
   // ==========================================
@@ -87,7 +88,7 @@ export const services = [
     desc: 'Develop user-friendly mobile applications for Android and iOS with custom features, intuitive interfaces and reliable integrations.',
     eyebrow: 'Mobile applications built around real user needs',
     headline: 'Mobile App Development That Brings Your Ideas to Life.',
-    intro: 'A well-designed mobile application makes it easier for customers to interact with your business, access services and complete everyday tasks. At TrueWebSoftware, we approach mobile app development by understanding your product idea, target users and business requirements before shaping the right application experience.',
+    intro: 'A well-designed mobile application makes it easier for customers to interact with your business, access services and complete everyday tasks. At True Web Software, we approach mobile app development by understanding your product idea, target users and business requirements before shaping the right application experience.',
     intro2: 'From cross-platform applications to platform-specific mobile experiences, we focus on intuitive navigation, practical functionality, API integrations and maintainable development. Our goal is to help you create a mobile product that serves users today and provides room for future improvements.',
     outcomes: [
       'Convenient access to your products and services',
@@ -139,8 +140,8 @@ export const services = [
       ['Do you provide maintenance after app development?', 'Yes. Ongoing maintenance can include bug fixes, compatibility updates, technical improvements and additional features based on your requirements.'],
       ['How long does mobile app development take?', 'The timeline depends on application complexity, number of screens, integrations and platform requirements. We define a realistic development scope after understanding your product idea.'],
     ],
-    metaTitle: 'Mobile App Development Company in India | TrueWebSoftware',
-    metaDescription: 'Build custom Android and iOS applications with TrueWebSoftware. Explore React Native, Flutter, mobile UI/UX design and API integration services.'
+    metaTitle: 'Mobile App Development Company in India | True Web Software',
+    metaDescription: 'Build custom Android and iOS applications with True Web Software. Explore React Native, Flutter, mobile UI/UX design and API integration services.'
   },
 
   // ==========================================
@@ -155,7 +156,7 @@ export const services = [
     eyebrow: 'Practical AI solutions for smarter marketing',
     headline: 'Use AI Marketing Solutions to Improve Customer Engagement.',
     intro: 'Managing customer enquiries, following up with potential customers and coordinating marketing activities can take significant time. AI-powered marketing solutions can help businesses organize these activities, respond to common questions and streamline repetitive tasks.',
-    intro2: 'At TrueWebSoftware, we identify practical opportunities to introduce AI into your marketing workflows. From website chat assistants and lead qualification to marketing automation and reporting, we develop solutions around your existing processes, tools and business objectives.',
+    intro2: 'At True Web Software, we identify practical opportunities to introduce AI into your marketing workflows. From website chat assistants and lead qualification to marketing automation and reporting, we develop solutions around your existing processes, tools and business objectives.',
     outcomes: [
       'More organized customer enquiry management',
       'Automated handling of suitable repetitive tasks',
@@ -206,8 +207,8 @@ export const services = [
       ['Can you automate repetitive marketing tasks?', 'Yes. Depending on your existing tools and workflows, automation can support activities such as enquiry organization, follow-up processes and internal notifications.'],
       ['How do you measure the effectiveness of AI marketing?', 'We identify suitable measurements based on the intended workflow. These may include response times, completed enquiries, qualified leads, workflow usage and reductions in manual tasks.'],
     ],
-    metaTitle: 'AI Marketing Solutions & Automation Services | TrueWebSoftware',
-    metaDescription: 'Explore AI marketing solutions from TrueWebSoftware, including AI chat assistants, lead qualification, marketing automation and intelligent workflow integration.'
+    metaTitle: 'AI Marketing Solutions & Automation Services | True Web Software',
+    metaDescription: 'Explore AI marketing solutions from True Web Software, including AI chat assistants, lead qualification, marketing automation and intelligent workflow integration.'
   },
 
   // ==========================================
@@ -222,7 +223,7 @@ export const services = [
     eyebrow: 'Search visibility built on useful content and strong foundations',
     headline: 'SEO & Content Marketing That Helps Customers Find You.',
     intro: 'When potential customers search online for products or services, your website needs to provide relevant information and a clear experience. Search engine optimization helps improve how search engines discover, understand and present your website in relevant search results.',
-    intro2: 'TrueWebSoftware approaches SEO through technical website improvements, keyword research, search-focused content and local optimization. We focus on understanding search intent and prioritizing improvements that support your business objectives and long-term organic visibility.',
+    intro2: 'True Web Software approaches SEO through technical website improvements, keyword research, search-focused content and local optimization. We focus on understanding search intent and prioritizing improvements that support your business objectives and long-term organic visibility.',
     outcomes: [
       'A stronger technical foundation for search visibility',
       'Website content aligned with customer search intent',
@@ -273,8 +274,8 @@ export const services = [
       ['Is local SEO useful for small businesses?', 'Local SEO can help businesses reach people searching for services in specific cities or service areas. It is particularly relevant when your business serves customers in defined geographic locations.'],
       ['How do you track SEO performance?', 'We can use tools such as Google Search Console and Google Analytics to review search impressions, clicks, organic traffic and other relevant website performance indicators.'],
     ],
-    metaTitle: 'SEO Services & Content Marketing Company in Noida | TrueWebSoftware',
-    metaDescription: 'Improve your website search visibility with TrueWebSoftware. Explore technical SEO, keyword research, on-page SEO, content marketing and local SEO services.'
+    metaTitle: 'SEO Services & Content Marketing Company in Noida | True Web Software',
+    metaDescription: 'Improve your website search visibility with True Web Software. Explore technical SEO, keyword research, on-page SEO, content marketing and local SEO services.'
   },
 
   // ==========================================
@@ -289,7 +290,7 @@ export const services = [
     eyebrow: 'Digital advertising guided by measurable objectives',
     headline: 'Paid Advertising That Connects Your Business With the Right Audience.',
     intro: 'Paid advertising helps businesses reach potential customers across search engines and social media platforms. However, an effective campaign requires more than setting a budget and publishing ads. Audience research, relevant messaging, landing pages and conversion tracking all play an important role.',
-    intro2: 'At TrueWebSoftware, we plan and manage digital advertising campaigns around your business objectives. From Google search campaigns to Facebook, Instagram and LinkedIn advertising, we focus on relevant targeting, campaign measurement and ongoing optimization.',
+    intro2: 'At True Web Software, we plan and manage digital advertising campaigns around your business objectives. From Google search campaigns to Facebook, Instagram and LinkedIn advertising, we focus on relevant targeting, campaign measurement and ongoing optimization.',
     outcomes: [
       'Campaigns aligned with specific business objectives',
       'Better understanding of advertising performance',
@@ -340,8 +341,8 @@ export const services = [
       ['Do you create landing pages for advertising campaigns?', 'Yes. We can develop campaign-specific landing pages designed to match your advertising message and guide visitors towards a relevant action.'],
       ['How do you measure advertising performance?', 'We review agreed metrics such as impressions, clicks, cost per click, enquiries, conversions and advertising spend, depending on the campaign objectives and tracking setup.'],
     ],
-    metaTitle: 'Paid Advertising & Google Ads Services | TrueWebSoftware',
-    metaDescription: 'Reach potential customers with paid advertising services from TrueWebSoftware. Explore Google Ads, Facebook Ads, Instagram Ads and LinkedIn campaign management.'
+    metaTitle: 'Paid Advertising & Google Ads Services | True Web Software',
+    metaDescription: 'Reach potential customers with paid advertising services from True Web Software. Explore Google Ads, Facebook Ads, Instagram Ads and LinkedIn campaign management.'
   },
 
   // ==========================================
@@ -356,7 +357,7 @@ export const services = [
     eyebrow: 'Custom software products built for evolving business needs',
     headline: 'SaaS Development That Turns Your Product Vision Into Reality.',
     intro: 'Building a successful Software as a Service (SaaS) product requires more than developing an application interface. It involves understanding your users, defining essential features, organizing application data and creating a dependable foundation for ongoing product development.',
-    intro2: 'At TrueWebSoftware, we help businesses plan and develop custom SaaS platforms based on their product requirements. From initial MVP planning and application architecture to API integrations, user management and subscription workflows, we focus on building maintainable software that can evolve with your business.',
+    intro2: 'At True Web Software, we help businesses plan and develop custom SaaS platforms based on their product requirements. From initial MVP planning and application architecture to API integrations, user management and subscription workflows, we focus on building maintainable software that can evolve with your business.',
     outcomes: [
       'A clearly defined first version of your software product',
       'Organized application features and user workflows',
@@ -408,8 +409,8 @@ export const services = [
       ['Will my SaaS platform scale as my business grows?', 'We focus on maintainable architecture and suitable deployment planning. However, actual scalability depends on application design, infrastructure, usage patterns and future technical requirements.'],
       ['Do you provide SaaS maintenance after development?', 'Yes. Ongoing support can include bug fixes, application updates, technical maintenance, integration improvements and additional functionality based on your requirements.'],
     ],
-    metaTitle: 'Custom SaaS Development Company in India | TrueWebSoftware',
-    metaDescription: 'Build custom SaaS platforms with TrueWebSoftware. Get product planning, MVP development, API integration, user management and subscription workflow solutions.'
+    metaTitle: 'Custom SaaS Development Company in India | True Web Software',
+    metaDescription: 'Build custom SaaS platforms with True Web Software. Get product planning, MVP development, API integration, user management and subscription workflow solutions.'
   },
 ]
 

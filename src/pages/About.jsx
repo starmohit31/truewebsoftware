@@ -1,3 +1,4 @@
+
 import { CheckCircle2, Rocket, Star, Globe, Award, Users, Target, Heart } from 'lucide-react'
 import SectionTitle from '../components/SectionTitle'
 import Button from '../components/Button'
@@ -26,7 +27,7 @@ export default function About() {
                 A Decade of Digital Experience
               </h2>
               <p className="text-slate-600 mb-4 leading-relaxed">
-                TrueWebSoftware is a digital marketing and software development agency based in Ghaziabad, India. We help startups, small businesses, and growing companies strengthen their digital presence through custom web solutions, AI-powered marketing strategies, and technology-driven services.
+                True Web Software is a digital marketing and software development agency based in Ghaziabad, India. We help startups, small businesses, and growing companies strengthen their digital presence through custom web solutions, AI-powered marketing strategies, and technology-driven services.
               </p>
               <p className="text-slate-600 mb-6 leading-relaxed">
                 Our team brings together development expertise, creative thinking, and digital marketing knowledge to build websites, mobile applications, SaaS platforms, and marketing campaigns aligned with business goals. From developing your digital platform to attracting potential customers, we focus on creating practical solutions that support long-term business growth.

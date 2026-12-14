@@ -139,7 +139,7 @@ function ServiceDetailContent({ service }) {
             </span>
 
             <h2 className="text-3xl sm:text-4xl font-bold text-[#0B1A33] mb-5">
-              A practical solution for your next stage of growth.
+              {service.headline}
             </h2>
 
             <p className="text-slate-600 leading-relaxed mb-4">
@@ -290,7 +290,7 @@ function ServiceDetailContent({ service }) {
 
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionIntro
-            eyebrow="Why TrueWebSoftware"
+            eyebrow="Why True Web Software"
             title="A partner focused on the outcome, not just the deliverable."
             description="Good execution starts with understanding what success means for your business."
             light

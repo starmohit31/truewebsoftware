@@ -147,7 +147,7 @@ export default function Home() {
               </h1>
 
               <p className="text-base sm:text-lg text-white/65 mb-8 max-w-md leading-relaxed">
-                At TrueWebSoftware, we help startups and growing businesses strengthen their online presence through AI-powered marketing, website development and data-informed digital strategies. From attracting potential customers to building engaging digital experiences, our solutions are designed around your business goals.
+                At True Web Software, we help startups and growing businesses strengthen their online presence through AI-powered marketing, website development and data-informed digital strategies. From attracting potential customers to building engaging digital experiences, our solutions are designed around your business goals.
               </p>
 
               <div className="grid grid-cols-2 gap-3 max-w-md">
@@ -244,7 +244,7 @@ export default function Home() {
       <section id="about" className="py-20 bg-[#F8FAFC]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-14">
-            <span className="inline-block px-5 py-1.5 mb-4 text-xs font-bold tracking-wider uppercase rounded-full bg-orange-500 text-white">ABOUT TRUEWEBSOFTWARE</span>
+            <span className="inline-block px-5 py-1.5 mb-4 text-xs font-bold tracking-wider uppercase rounded-full bg-orange-500 text-white">ABOUT True Web Software</span>
             <h2 className="text-3xl sm:text-4xl font-bold text-[#0B1A33] mb-2">Who We Are</h2>
             <p className="text-slate-500">Your Digital Partner for Business Growth</p>
           </div>
@@ -255,7 +255,7 @@ export default function Home() {
                 <span className="absolute -bottom-1.5 left-0 w-14 h-[3px] bg-orange-500 rounded-full" />
               </h3>
               <p className="text-slate-600 mb-4 leading-relaxed text-[15px]">
-                TrueWebSoftware is a digital marketing and software development agency based in Ghaziabad, India. We help startups, small businesses, and growing companies strengthen their digital presence through custom web solutions, AI-powered marketing strategies, and technology-driven services.
+                True Web Software is a digital marketing and software development agency based in Ghaziabad, India. We help startups, small businesses, and growing companies strengthen their digital presence through custom web solutions, AI-powered marketing strategies, and technology-driven services.
               </p>
               <p className="text-slate-600 mb-6 leading-relaxed text-[15px]">
                 Our team brings together development expertise, creative thinking, and digital marketing knowledge to build websites, mobile applications, SaaS platforms, and marketing campaigns aligned with business goals. From developing your digital platform to attracting potential customers, we focus on creating practical solutions that support long-term business growth.

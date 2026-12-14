@@ -11,7 +11,7 @@ export default function Header() {
             <div className="flex items-center">
               <img
                 src="/truewebsoftware/logo.png"
-                alt="TrueWebSoftware"
+                alt="truewebsoftware"
                 className="h-20 w-auto object-contain"
               />
             </div>

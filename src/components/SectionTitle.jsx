@@ -1,3 +1,4 @@
+
 export default function SectionTitle({ badge, title, subtitle, light = false, center = true }) {
   return (
     <div className={`mb-12 ${center ? 'text-center' : 'text-left'}`}>
