@@ -11,23 +11,29 @@ import Blog from './pages/Blog'
 import ServiceDetail from './pages/ServiceDetail'
 import Testimonials from './pages/Testimonials'
 import NotFound from './pages/NotFound'
+import ScrollToTop from './components/ScrollToTop'
+import Chatbot from './components/Chatbot'
 
 function App() {
   return (
-    <Routes>
-      <Route path="/" element={<MainLayout />}>
-        <Route index element={<Home />} />
-        <Route path="about" element={<About />} />
-        <Route path="services" element={<Services />} />
-        <Route path="services/:slug" element={<ServiceDetail />} />
-        <Route path="portfolio" element={<Portfolio />} />
-        <Route path="testimonials" element={<Testimonials />} />
-        <Route path="contact" element={<Contact />} />
-        <Route path="career" element={<Career />} />
-        <Route path="blog" element={<Blog />} />
-        <Route path="*" element={<NotFound />} />
-      </Route>
-    </Routes>
+    <>
+      <ScrollToTop />
+      <Chatbot />
+      <Routes>
+        <Route path="/" element={<MainLayout />}>
+          <Route index element={<Home />} />
+          <Route path="about" element={<About />} />
+          <Route path="services" element={<Services />} />
+          <Route path="services/:slug" element={<ServiceDetail />} />
+          <Route path="portfolio" element={<Portfolio />} />
+          <Route path="testimonials" element={<Testimonials />} />
+          <Route path="contact" element={<Contact />} />
+          <Route path="career" element={<Career />} />
+          <Route path="blog" element={<Blog />} />
+          <Route path="*" element={<NotFound />} />
+        </Route>
+      </Routes>
+    </>
   )
 }
 

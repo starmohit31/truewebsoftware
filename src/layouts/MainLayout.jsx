@@ -1,6 +1,5 @@
 
-import { Outlet, useLocation } from 'react-router-dom'
-import { useEffect } from 'react'
+import { Outlet } from 'react-router-dom'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
 import useScrollReveal from '../hooks/useScrollReveal'
@@ -18,33 +17,25 @@ function WhatsAppIcon({ className = 'w-7 h-7' }) {
   )
 }
 
-function ScrollToTop() {
-  const { pathname } = useLocation()
-  useEffect(() => {
-    window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
-  }, [pathname])
-  return null
-}
-
 export default function MainLayout() {
-  const { pathname } = useLocation()
   useScrollReveal()
 
   return (
     <div className="min-h-screen flex flex-col bg-white">
-      <ScrollToTop />
       <Header />
+
       <main className="flex-1">
-        {/* key forces remount of page on route change */}
-        <Outlet key={pathname} />
+        <Outlet />
       </main>
+
       <Footer />
 
+      {/* WhatsApp Button */}
       <a
         href="https://wa.me/+919871734368"
         target="_blank"
         rel="noopener noreferrer"
-        className="fixed bottom-6 right-6 z-[9999] w-14 h-14 bg-[#25D366] rounded-xl flex items-center justify-center shadow-lg hover:scale-110 transition-transform wa-pulse text-white"
+        className="fixed bottom-6 right-6 z-[9998] w-14 h-14 bg-[#25D366] rounded-xl flex items-center justify-center shadow-lg hover:scale-110 transition-transform wa-pulse text-white"
         aria-label="Chat on WhatsApp"
         title="Chat on WhatsApp"
       >

@@ -6,15 +6,19 @@ export default function useScrollReveal() {
   const { pathname } = useLocation()
 
   useEffect(() => {
-    // Small delay so new page DOM is painted
+    let observer
+
     const timer = setTimeout(() => {
-      const els = document.querySelectorAll('.reveal')
-      if (!els.length) return
+      const elements = document.querySelectorAll('.reveal')
 
-      // Reset previous visible state for fresh animation (optional)
-      els.forEach((el) => el.classList.remove('visible'))
+      if (!elements.length) return
 
-      const observer = new IntersectionObserver(
+      // Reset reveal animation on route change
+      elements.forEach((el) => {
+        el.classList.remove('visible')
+      })
+
+      observer = new IntersectionObserver(
         (entries) => {
           entries.forEach((entry) => {
             if (entry.isIntersecting) {
@@ -23,30 +27,28 @@ export default function useScrollReveal() {
             }
           })
         },
-        { threshold: 0.08, rootMargin: '0px 0px -20px 0px' }
+        {
+          threshold: 0.08,
+          rootMargin: '0px 0px -20px 0px',
+        }
       )
 
-      els.forEach((el) => observer.observe(el))
+      elements.forEach((el) => {
+        observer.observe(el)
 
-      // Also immediately show elements already in viewport
-      els.forEach((el) => {
+        // Immediately reveal elements already in viewport
         const rect = el.getBoundingClientRect()
+
         if (rect.top < window.innerHeight && rect.bottom > 0) {
           el.classList.add('visible')
           observer.unobserve(el)
         }
       })
-
-      // Store observer for cleanup
-      window.__revealObserver = observer
     }, 50)
 
     return () => {
       clearTimeout(timer)
-      if (window.__revealObserver) {
-        window.__revealObserver.disconnect()
-        window.__revealObserver = null
-      }
+      observer?.disconnect()
     }
   }, [pathname])
 }
