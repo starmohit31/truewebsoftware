@@ -4,13 +4,85 @@ import {
   Layout, Layers, Workflow, Bot, MessageSquare, Users, BarChart3, MapPin,
   FileSearch, Link2, Megaphone, MousePointerClick, LineChart, CreditCard,
   Server, Lock, ClipboardList, Palette, Code, TestTube2,
-  ShieldCheck, Rocket
+  ShieldCheck, Rocket, Sparkles, Settings, FileText, Building2
 } from 'lucide-react';
 
 
 export const services = [
   // ==========================================
-  // 1. WEBSITE DEVELOPMENT
+  // 1. AI SEO & GEO
+  // ==========================================
+  {
+    slug: 'ai-seo-geo',
+    title: 'AI SEO & GEO',
+    shortTitle: 'AI SEO & GEO',
+    icon: Search,
+    desc: 'Improve your online visibility across search engines and AI-powered platforms with strategic SEO and Generative Engine Optimization (GEO) designed to help your business get discovered.',
+    eyebrow: 'Smarter search visibility for the AI-powered digital world',
+    headline: 'AI SEO & GEO Services That Help Your Business Get Found Everywhere.',
+    intro: 'Search behavior is evolving beyond traditional search engine results. People are increasingly using AI-powered platforms like ChatGPT, Google AI Overviews, Gemini and Perplexity to discover businesses, research products and find answers. Businesses need a strategy that goes beyond conventional SEO to remain visible across these changing search experiences.',
+    intro2: 'At True Web Software, we combine traditional SEO techniques with Generative Engine Optimization (GEO) to strengthen your digital presence across search engines and AI-driven discovery platforms. From technical SEO and content optimization to structured data, entity building and AI search visibility strategies, we help create a strong foundation for long-term organic growth.',
+    outcomes: [
+      'Improved website visibility across traditional and AI-powered search experiences',
+      'Content structured to address user questions and search intent',
+      'A stronger digital presence through technical SEO and entity optimization'
+    ],
+    offers: [
+      ['AI Search Optimization', 'Optimize your website content and digital presence to improve discoverability across AI-powered search experiences, including ChatGPT, Gemini and Perplexity.', Brain],
+      ['Generative Engine Optimization (GEO)', 'Develop GEO strategies that help AI systems understand your brand, content, expertise and relevance when generating answers to user queries.', Sparkles],
+      ['Traditional SEO & Keyword Strategy', 'Research relevant keywords, analyze search intent and optimize website pages to improve organic search visibility and attract relevant visitors.', Search],
+      ['Technical SEO Optimization', 'Improve website crawlability, indexing, page structure, loading performance, mobile usability and other technical factors that support search engine accessibility.', Settings],
+      ['Content & Semantic SEO', 'Create and optimize useful, well-structured content using topic relevance, semantic keywords, entity relationships and question-based search intent.', FileText],
+      ['Schema Markup & Structured Data', 'Implement relevant structured data to help search engines understand your website content, business information, services and important page entities.', Code],
+      ['Entity & Brand Optimization', 'Strengthen your brand’s digital identity through consistent business information, relevant online references and clear connections between your brand, services and industry.', Building2],
+      ['SEO Performance Monitoring', 'Monitor organic search performance, keyword visibility, indexing health and relevant AI search visibility indicators to identify opportunities for improvement.', BarChart3],
+    ],
+    technologies: [
+      ['Google Search Console', 'Search performance and indexing analysis'],
+      ['Google Analytics 4', 'Website traffic and user behavior tracking'],
+      ['Schema Markup', 'Structured data and entity understanding'],
+      ['Technical SEO Tools', 'Website audits and optimization'],
+      ['AI Search Platforms', 'ChatGPT, Gemini and Perplexity visibility research'],
+      ['Keyword Research Tools', 'Search intent and keyword analysis'],
+    ],
+    process: [
+      ['SEO & AI Visibility Audit', 'Analyze your website structure, existing search performance, technical SEO health, content quality and current visibility opportunities across AI-powered search experiences.'],
+      ['Keyword & Search Intent Research', 'Identify relevant keywords, conversational queries, customer questions and topic opportunities based on your audience and business goals.'],
+      ['Content & GEO Strategy', 'Develop a content strategy focused on topical relevance, semantic relationships, clear answers, brand entities and information that AI systems can understand.'],
+      ['Technical SEO & On-Page Optimization', 'Improve page structure, metadata, internal linking, structured data, website performance and other important SEO elements.'],
+      ['Monitoring & Continuous Improvement', 'Review organic search performance, content visibility, technical health and available AI search visibility signals to guide ongoing improvements.'],
+    ],
+    benefits: [
+      'Improved visibility across traditional search engines',
+      'GEO strategies for AI-powered search experiences',
+      'Content optimization around user intent and relevant topics',
+      'Better website structure and technical SEO health',
+      'Structured data and schema markup implementation',
+      'Stronger brand entity and topical relevance',
+      'Optimization for conversational and question-based searches',
+      'Ongoing SEO performance tracking and improvements'
+    ],
+    projects: [
+      'AI Search Visibility Optimization',
+      'Business Website SEO Growth',
+      'Content & Generative Engine Optimization'
+    ],
+    faqs: [
+      ['What is AI SEO?', 'AI SEO is the practice of adapting website content, technical SEO and digital visibility strategies to evolving AI-powered search experiences. It combines traditional search optimization with approaches that help AI systems understand and interpret your website content.'],
+      ['What is Generative Engine Optimization (GEO)?', 'Generative Engine Optimization (GEO) focuses on improving how your brand and content can be discovered, understood and potentially referenced by AI-powered answer engines such as ChatGPT, Gemini and Perplexity.'],
+      ['What is the difference between SEO and GEO?', 'Traditional SEO focuses primarily on improving website visibility in search engine results. GEO focuses on improving brand and content visibility in AI-generated answers. Both approaches can work together as part of a broader search visibility strategy.'],
+      ['Can you optimize my website for ChatGPT and Google AI Overviews?', 'Yes. We can optimize your website content, structure, entities and technical SEO to make information clearer and more accessible to search systems. However, inclusion or citations in AI-generated answers cannot be guaranteed.'],
+      ['Does GEO replace traditional SEO?', 'No. GEO does not replace traditional SEO. Search engine optimization remains an important foundation, while GEO extends your strategy to include AI-powered discovery and answer experiences.'],
+      ['How long does AI SEO and GEO take to show results?', 'Results depend on your website condition, industry competition, content quality, domain authority and implementation. SEO improvements generally require consistent effort, and AI search visibility can vary across platforms and queries.'],
+      ['Do you provide ongoing AI SEO and GEO services?', 'Yes. We provide ongoing optimization support that can include technical SEO improvements, content updates, keyword research, structured data implementation, performance monitoring and evolving GEO strategies.'],
+      ['Can a new website benefit from AI SEO and GEO?', 'Yes. A new website can establish a strong search foundation through proper technical setup, relevant content, structured data, clear brand information and search intent-focused optimization from the beginning.'],
+    ],
+    metaTitle: 'AI SEO & GEO Services Company in India | True Web Software',
+    metaDescription: 'Improve your online visibility with AI SEO and GEO services by True Web Software. Optimize for Google, ChatGPT, Gemini and Perplexity with technical SEO, content and AI search strategies.'
+  },
+
+  // ==========================================
+  // 2. WEBSITE DEVELOPMENT
   // ==========================================
   {
     slug: 'website-development',
@@ -78,7 +150,7 @@ export const services = [
   },
 
   // ==========================================
-  // 2. MOBILE APP DEVELOPMENT
+  // 3. MOBILE APP DEVELOPMENT
   // ==========================================
   {
     slug: 'mobile-app-development',
@@ -145,7 +217,7 @@ export const services = [
   },
 
   // ==========================================
-  // 3. AI MARKETING SOLUTIONS
+  // 4. AI MARKETING SOLUTIONS
   // ==========================================
   {
     slug: 'ai-marketing-solutions',
@@ -212,7 +284,7 @@ export const services = [
   },
 
   // ==========================================
-  // 4. SEO & CONTENT MARKETING
+  // 5. SEO & CONTENT MARKETING
   // ==========================================
   {
     slug: 'seo-content-marketing',
@@ -279,7 +351,7 @@ export const services = [
   },
 
   // ==========================================
-  // 5. PAID ADVERTISING
+  // 6. PAID ADVERTISING
   // ==========================================
   {
     slug: 'paid-advertising',
@@ -343,74 +415,6 @@ export const services = [
     ],
     metaTitle: 'Paid Advertising & Google Ads Services | True Web Software',
     metaDescription: 'Reach potential customers with paid advertising services from True Web Software. Explore Google Ads, Facebook Ads, Instagram Ads and LinkedIn campaign management.'
-  },
-
-  // ==========================================
-  // 6. SAAS DEVELOPMENT
-  // ==========================================
-  {
-    slug: 'saas-development',
-    title: 'SaaS Development',
-    shortTitle: 'SaaS Development',
-    icon: Cloud,
-    desc: 'Build custom SaaS applications with user accounts, subscription workflows, API integrations and cloud-based functionality tailored to your product.',
-    eyebrow: 'Custom software products built for evolving business needs',
-    headline: 'SaaS Development That Turns Your Product Vision Into Reality.',
-    intro: 'Building a successful Software as a Service (SaaS) product requires more than developing an application interface. It involves understanding your users, defining essential features, organizing application data and creating a dependable foundation for ongoing product development.',
-    intro2: 'At True Web Software, we help businesses plan and develop custom SaaS platforms based on their product requirements. From initial MVP planning and application architecture to API integrations, user management and subscription workflows, we focus on building maintainable software that can evolve with your business.',
-    outcomes: [
-      'A clearly defined first version of your software product',
-      'Organized application features and user workflows',
-      'A flexible technical foundation for future development'
-    ],
-    offers: [
-      ['Custom SaaS platforms', 'Develop browser-based software applications tailored to your business model, product functionality and customer requirements.', Cloud],
-      ['API development & integration', 'Build and integrate APIs to connect application features, external services and existing business systems.', Workflow],
-      ['User accounts & role management', 'Implement user registration, authentication, account profiles and role-based access according to application requirements.', Lock],
-      ['Subscription & billing workflows', 'Integrate suitable payment services and subscription workflows for plan selection, billing activities and subscription management.', CreditCard],
-      ['Admin dashboards', 'Create centralized dashboards that help administrators manage users, application records and important operational information.', BarChart3],
-      ['Cloud deployment & maintenance', 'Prepare application deployment and support ongoing technical maintenance, monitoring and planned improvements.', Server],
-    ],
-    technologies: [
-      ['React', 'SaaS application interfaces'],
-      ['Node.js', 'Server-side JavaScript development'],
-      ['REST APIs', 'Application and third-party integrations'],
-      ['Databases', 'Structured application data management'],
-      ['Cloud hosting', 'Application deployment infrastructure'],
-      ['Authentication', 'User identity and access management'],
-    ],
-    process: [
-      ['Product discovery & requirements', 'Understand your target users, product idea, business model and the core functionality needed for the first release.'],
-      ['Architecture & technical planning', 'Plan application structure, database requirements, user permissions, integrations and technical priorities.'],
-      ['UI/UX design & development', 'Build the application interface, essential user journeys, backend functionality and required integrations.'],
-      ['Testing & quality assurance', 'Review application workflows, user permissions, data handling, integrations and deployment readiness.'],
-      ['Deployment & future improvements', 'Prepare the agreed product release and identify future improvements based on actual usage and changing business requirements.'],
-    ],
-    benefits: [
-      'Product development aligned with your business model',
-      'MVP planning around essential user requirements',
-      'Maintainable application structure and functionality',
-      'User accounts and permission management',
-      'Integration planning for third-party services',
-      'Subscription and billing workflow integration',
-      'Testing across important application journeys',
-      'A flexible approach to future product improvements'
-    ],
-    projects: [
-      'Team Collaboration Tool',
-      'AI Lead Generation Platform',
-      'Digital Marketing Dashboard'
-    ],
-    faqs: [
-      ['What is SaaS development?', 'SaaS development involves creating software applications that users can access over the internet, commonly through a subscription or account-based model. These applications are hosted online and maintained through an ongoing software development process.'],
-      ['Can you help me build a SaaS MVP?', 'Yes. We can help define the core problem, identify essential features and plan an initial Minimum Viable Product (MVP) that focuses on the most important user requirements.'],
-      ['Can my SaaS application include subscription payments?', 'Yes. We can plan and integrate subscription and payment workflows using a suitable payment provider based on your target market, business model and technical requirements.'],
-      ['Can you integrate third-party APIs into my SaaS platform?', 'Yes. We can integrate external services through suitable APIs after reviewing their documentation, authentication requirements and data handling capabilities.'],
-      ['Will my SaaS platform scale as my business grows?', 'We focus on maintainable architecture and suitable deployment planning. However, actual scalability depends on application design, infrastructure, usage patterns and future technical requirements.'],
-      ['Do you provide SaaS maintenance after development?', 'Yes. Ongoing support can include bug fixes, application updates, technical maintenance, integration improvements and additional functionality based on your requirements.'],
-    ],
-    metaTitle: 'Custom SaaS Development Company in India | True Web Software',
-    metaDescription: 'Build custom SaaS platforms with True Web Software. Get product planning, MVP development, API integration, user management and subscription workflow solutions.'
   },
 ]
 

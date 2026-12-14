@@ -22,7 +22,7 @@ const perks = [
   {
     icon: Briefcase,
     title: 'Diverse Project Experience',
-    desc: 'Explore different technologies and business challenges through projects involving SaaS, e-commerce and AI-powered marketing solutions.',
+    desc: 'Explore different technologies and business challenges through projects involving AI SEO & GEO, e-commerce and AI-powered marketing solutions.',
   },
 ]
 
@@ -84,8 +84,8 @@ export default function Career() {
                 <Briefcase className="w-8 h-8 text-orange-500" />
               </div>
 
-              <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-orange-600 bg-orange-50 px-4 py-2 rounded-full mb-5">
-                <span className="w-2 h-2 rounded-full bg-orange-500" />
+              <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-orange-600 bg-orange-50 px-4 py-2 rounded-xl mb-5">
+                <span className="w-2 h-2 rounded-xl bg-orange-500" />
                 No Current Openings
               </span>
 

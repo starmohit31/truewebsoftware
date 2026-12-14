@@ -116,7 +116,7 @@ export default function Navbar() {
 
         <a
           href="tel:+919871734368"
-          className="ml-1 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-orange-500 hover:bg-orange-600 text-white text-sm font-semibold shadow-lg shadow-orange-500/25 transition-all"
+          className="ml-1 inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-orange-500 hover:bg-orange-600 text-white text-sm font-semibold shadow-lg shadow-orange-500/25 transition-all"
         >
           <Phone className="w-4 h-4" />
           Call Now
@@ -243,7 +243,7 @@ export default function Navbar() {
           <div className="px-5 pt-3 pb-1">
             <a
               href="tel:+919871734368"
-              className="flex items-center justify-center gap-2 w-full px-4 py-2.5 rounded-full bg-orange-500 text-white text-sm font-semibold"
+              className="flex items-center justify-center gap-2 w-full px-4 py-2.5 rounded-xl bg-orange-500 text-white text-sm font-semibold"
             >
               <Phone className="w-4 h-4" />
               Call Now

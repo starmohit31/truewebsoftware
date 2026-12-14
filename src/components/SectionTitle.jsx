@@ -3,7 +3,7 @@ export default function SectionTitle({ badge, title, subtitle, light = false, ce
   return (
     <div className={`mb-12 ${center ? 'text-center' : 'text-left'}`}>
       {badge && (
-        <span className="inline-block px-4 py-1.5 mb-4 text-xs font-semibold tracking-wider uppercase rounded-full bg-orange-500/10 text-orange-500 border border-orange-500/20">
+        <span className="inline-block px-4 py-1.5 mb-4 text-xs font-semibold tracking-wider uppercase rounded-xl bg-orange-500/10 text-orange-500 border border-orange-500/20">
           {badge}
         </span>
       )}

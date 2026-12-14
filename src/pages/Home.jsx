@@ -10,6 +10,13 @@ import {
 
 const services = [
   {
+    icon: Search,
+    title: 'AI SEO & GEO',
+    slug: 'ai-seo-geo',
+    desc: 'Improve your online visibility across traditional search engines and AI-powered platforms with AI SEO and Generative Engine Optimization (GEO). We optimize your website content, technical structure and brand presence to support better search discoverability.',
+    items: ['AI Search Optimization', 'Generative Engine Optimization', 'Technical SEO & Content Optimization'],
+  },
+  {
     icon: Code2,
     title: 'Website Development',
     slug: 'website-development',
@@ -43,13 +50,6 @@ const services = [
     slug: 'paid-advertising',
     desc: 'Reach potential customers through targeted paid advertising campaigns across major digital platforms. We help businesses plan, manage, and optimize advertising campaigns with a focus on lead generation, audience targeting, and efficient ad spending.',
     items: ['Google Ads Management', 'Facebook & Instagram Ads', 'LinkedIn Ads'],
-  },
-  {
-    icon: Cloud,
-    title: 'SaaS Development',
-    slug: 'saas-development',
-    desc: 'Bring your software product idea to life with custom SaaS development services. We build scalable, cloud-based applications with the functionality, integrations, and infrastructure needed to support your business as it grows.',
-    items: ['Custom SaaS Platforms', 'API Development & Integration', 'Cloud-Based Software Solutions'],
   },
 ]
 
@@ -116,17 +116,17 @@ export default function Home() {
           {/* Rocket */}
           <div className="hero-rocket" style={{ bottom: '18%', right: '12%', width: 70, height: 70 }}>
             <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-full h-full opacity-60">
-              <path d="M32 4C32 4 20 20 20 36C20 42 24 48 32 52C40 48 44 42 44 36C44 20 32 4 32 4Z" fill="url(#rocketGrad)" stroke="#8fa6bb" strokeWidth="1.5"/>
-              <circle cx="32" cy="28" r="6" fill="#2a5d90"/>
-              <circle cx="32" cy="28" r="3.5" fill="#b8e6ff"/>
-              <path d="M20 40L12 50L22 42Z" fill="#1f4f84"/>
-              <path d="M44 40L52 50L42 42Z" fill="#1f4f84"/>
-              <path d="M28 50L36 50L34 60L30 60Z" fill="#33475c"/>
+              <path d="M32 4C32 4 20 20 20 36C20 42 24 48 32 52C40 48 44 42 44 36C44 20 32 4 32 4Z" fill="url(#rocketGrad)" stroke="#8fa6bb" strokeWidth="1.5" />
+              <circle cx="32" cy="28" r="6" fill="#2a5d90" />
+              <circle cx="32" cy="28" r="3.5" fill="#b8e6ff" />
+              <path d="M20 40L12 50L22 42Z" fill="#1f4f84" />
+              <path d="M44 40L52 50L42 42Z" fill="#1f4f84" />
+              <path d="M28 50L36 50L34 60L30 60Z" fill="#33475c" />
               <defs>
                 <linearGradient id="rocketGrad" x1="20" y1="4" x2="44" y2="52">
-                  <stop stopColor="#f8fbff"/>
-                  <stop offset="0.5" stopColor="#d9e7f3"/>
-                  <stop offset="1" stopColor="#b8cde0"/>
+                  <stop stopColor="#f8fbff" />
+                  <stop offset="0.5" stopColor="#d9e7f3" />
+                  <stop offset="1" stopColor="#b8cde0" />
                 </linearGradient>
               </defs>
             </svg>
@@ -136,7 +136,7 @@ export default function Home() {
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-20 lg:pt-20 lg:pb-24">
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <div>
-              <div className="inline-flex items-center gap-2 px-4 py-1.5 mb-7 rounded-full border border-orange-500/40 bg-orange-500/10 text-orange-400 text-xs font-semibold tracking-wide uppercase">
+              <div className="inline-flex items-center gap-2 px-4 py-1.5 mb-7 rounded-xl border border-orange-500/40 bg-orange-500/10 text-orange-400 text-xs font-semibold tracking-wide uppercase">
                 <Rocket className="w-3.5 h-3.5" />
                 AI-Powered Digital Marketing & Technology Solutions
               </div>
@@ -165,7 +165,7 @@ export default function Home() {
                 <div className="h-1.5 bg-gradient-to-r from-orange-500 to-orange-400" />
                 <div className="p-6 sm:p-7">
                   <div className="flex justify-center mb-4">
-                    <span className="inline-flex items-center gap-1.5 px-3 py-1 text-[11px] font-bold uppercase tracking-wide rounded-full bg-red-500 text-white">
+                    <span className="inline-flex items-center gap-1.5 px-3 py-1 text-[11px] font-bold uppercase tracking-wide rounded-xl bg-red-500 text-white">
                       Explore AI Marketing for Your Business
                     </span>
                   </div>
@@ -244,7 +244,7 @@ export default function Home() {
       <section id="about" className="py-20 bg-[#F8FAFC]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-14">
-            <span className="inline-block px-5 py-1.5 mb-4 text-xs font-bold tracking-wider uppercase rounded-full bg-orange-500 text-white">ABOUT True Web Software</span>
+            <span className="inline-block px-5 py-1.5 mb-4 text-xs font-bold tracking-wider uppercase rounded-xl bg-orange-500 text-white">ABOUT True Web Software</span>
             <h2 className="text-3xl sm:text-4xl font-bold text-[#0B1A33] mb-2">Who We Are</h2>
             <p className="text-slate-500">Your Digital Partner for Business Growth</p>
           </div>
@@ -252,13 +252,13 @@ export default function Home() {
             <div>
               <h3 className="text-2xl font-bold text-[#0B1A33] mb-4 relative inline-block">
                 A Decade of Digital Experience
-                <span className="absolute -bottom-1.5 left-0 w-14 h-[3px] bg-orange-500 rounded-full" />
+                <span className="absolute -bottom-1.5 left-0 w-14 h-[3px] bg-orange-500 rounded-xl" />
               </h3>
               <p className="text-slate-600 mb-4 leading-relaxed text-[15px]">
                 True Web Software is a digital marketing and software development agency based in Ghaziabad, India. We help startups, small businesses, and growing companies strengthen their digital presence through custom web solutions, AI-powered marketing strategies, and technology-driven services.
               </p>
               <p className="text-slate-600 mb-6 leading-relaxed text-[15px]">
-                Our team brings together development expertise, creative thinking, and digital marketing knowledge to build websites, mobile applications, SaaS platforms, and marketing campaigns aligned with business goals. From developing your digital platform to attracting potential customers, we focus on creating practical solutions that support long-term business growth.
+                Our team brings together development expertise, creative thinking, and digital marketing knowledge to build websites, mobile applications, AI SEO & GEO, and marketing campaigns aligned with business goals. From developing your digital platform to attracting potential customers, we focus on creating practical solutions that support long-term business growth.
               </p>
               <div className="grid grid-cols-2 gap-3 mb-8">
                 {['100% Customized Solutions', 'Startup-Friendly Pricing', 'Business-Focused Strategies', 'Ongoing Technical Support'].map((item) => (
@@ -268,7 +268,7 @@ export default function Home() {
                   </div>
                 ))}
               </div>
-              {/* <Link to="/services" className="inline-flex items-center px-6 py-2.5 rounded-full bg-orange-500 hover:bg-orange-600 text-white text-sm font-semibold transition">
+              {/* <Link to="/services" className="inline-flex items-center px-6 py-2.5 rounded-xl bg-orange-500 hover:bg-orange-600 text-white text-sm font-semibold transition">
                 OUR SERVICES
               </Link> */}
             </div>
@@ -295,7 +295,7 @@ export default function Home() {
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {services.map((s) => (
               <Link to={`/services/${s.slug}`} key={s.title} className="group relative block bg-white rounded-2xl p-7 border border-slate-100 shadow-sm hover:shadow-xl hover:border-orange-100 transition-all duration-300 overflow-hidden card-hover reveal">
-                <div className="absolute -top-6 -right-6 w-28 h-28 rounded-full bg-orange-50 group-hover:bg-orange-100/80 transition-colors" />
+                <div className="absolute -top-6 -right-6 w-28 h-28 rounded-xl bg-orange-50 group-hover:bg-orange-100/80 transition-colors" />
                 <div className="relative">
                   <div className="w-12 h-12 rounded-xl bg-orange-500 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform shadow-md shadow-orange-500/20">
                     <s.icon className="w-6 h-6 text-white" />
@@ -320,7 +320,7 @@ export default function Home() {
       <section id="portfolio" className="py-20 bg-[#0B1A33]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-14">
-            <span className="inline-block px-5 py-1.5 mb-4 text-xs font-bold tracking-wider uppercase rounded-full border border-orange-500/50 text-orange-400">PORTFOLIO</span>
+            <span className="inline-block px-5 py-1.5 mb-4 text-xs font-bold tracking-wider uppercase rounded-xl border border-orange-500/50 text-orange-400">PORTFOLIO</span>
             <h2 className="text-3xl sm:text-4xl font-bold text-white mb-2">Our Recent Work</h2>
             <p className="text-white/50">Check out some of our successful projects</p>
           </div>
@@ -339,7 +339,7 @@ export default function Home() {
       <section id="testimonials" className="py-20 bg-[#F8FAFC]">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <span className="inline-block px-5 py-1.5 mb-4 text-xs font-bold tracking-wider uppercase rounded-full bg-orange-500 text-white">TESTIMONIALS</span>
+            <span className="inline-block px-5 py-1.5 mb-4 text-xs font-bold tracking-wider uppercase rounded-xl bg-orange-500 text-white">TESTIMONIALS</span>
             <h2 className="text-3xl sm:text-4xl font-bold text-[#0B1A33] mb-2">What Our Clients Say</h2>
             <p className="text-slate-500 text-sm">Don't just take our word for it. Here's what our happy clients have to say about working with us.</p>
           </div>
@@ -352,7 +352,7 @@ export default function Home() {
               ))}
             </div>
             <div className="flex items-center gap-3">
-              <div className="w-12 h-12 rounded-full bg-orange-100 flex items-center justify-center text-orange-600 font-bold text-lg border-2 border-orange-200">
+              <div className="w-12 h-12 rounded-xl bg-orange-100 flex items-center justify-center text-orange-600 font-bold text-lg border-2 border-orange-200">
                 {testimonials[testimonialIdx].name.charAt(0)}
               </div>
               <div>
@@ -364,27 +364,27 @@ export default function Home() {
               </div>
             </div>
             <div className="flex items-center justify-between mt-8">
-              <button onClick={() => setTestimonialIdx((i) => (i === 0 ? testimonials.length - 1 : i - 1))} className="w-10 h-10 rounded-full bg-orange-500 text-white flex items-center justify-center hover:bg-orange-600 transition shadow-md">
+              <button onClick={() => setTestimonialIdx((i) => (i === 0 ? testimonials.length - 1 : i - 1))} className="w-10 h-10 rounded-xl bg-orange-500 text-white flex items-center justify-center hover:bg-orange-600 transition shadow-md">
                 <ChevronLeft className="w-5 h-5" />
               </button>
               <div className="flex gap-2">
                 {testimonials.map((_, i) => (
-                  <button key={i} onClick={() => setTestimonialIdx(i)} className={`w-2.5 h-2.5 rounded-full transition-colors ${i === testimonialIdx ? 'bg-orange-500' : 'bg-slate-300'}`} />
+                  <button key={i} onClick={() => setTestimonialIdx(i)} className={`w-2.5 h-2.5 rounded-xl transition-colors ${i === testimonialIdx ? 'bg-orange-500' : 'bg-slate-300'}`} />
                 ))}
               </div>
-              <button onClick={() => setTestimonialIdx((i) => (i === testimonials.length - 1 ? 0 : i + 1))} className="w-10 h-10 rounded-full bg-orange-500 text-white flex items-center justify-center hover:bg-orange-600 transition shadow-md">
+              <button onClick={() => setTestimonialIdx((i) => (i === testimonials.length - 1 ? 0 : i + 1))} className="w-10 h-10 rounded-xl bg-orange-500 text-white flex items-center justify-center hover:bg-orange-600 transition shadow-md">
                 <ChevronRight className="w-5 h-5" />
               </button>
             </div>
           </div>
           <div className="flex flex-wrap justify-center gap-3 mt-10">
-            <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-slate-200 text-sm font-medium text-slate-700 shadow-sm">
+            <div className="flex items-center gap-2 px-4 py-2 rounded-xl bg-white border border-slate-200 text-sm font-medium text-slate-700 shadow-sm">
               <Shield className="w-4 h-4 text-orange-500" /> 500+ Happy Clients
             </div>
-            <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-slate-200 text-sm font-medium text-slate-700 shadow-sm">
+            <div className="flex items-center gap-2 px-4 py-2 rounded-xl bg-white border border-slate-200 text-sm font-medium text-slate-700 shadow-sm">
               <Star className="w-4 h-4 text-orange-500" /> 4.9/5 Average Rating
             </div>
-            <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-slate-200 text-sm font-medium text-slate-700 shadow-sm">
+            <div className="flex items-center gap-2 px-4 py-2 rounded-xl bg-white border border-slate-200 text-sm font-medium text-slate-700 shadow-sm">
               <Globe className="w-4 h-4 text-orange-500" /> Pan India Service
             </div>
           </div>

@@ -10,7 +10,7 @@ export default function NotFound() {
         {/* 404 Illustration */}
         <div className="relative mb-8">
           <div className="absolute inset-0 flex items-center justify-center">
-            <div className="w-56 h-56 bg-orange-500/10 rounded-full blur-3xl" />
+            <div className="w-56 h-56 bg-orange-500/10 rounded-xl blur-3xl" />
           </div>
 
           <div className="relative flex items-center justify-center gap-3">
@@ -29,8 +29,8 @@ export default function NotFound() {
         </div>
 
         {/* Content */}
-        <span className="inline-flex items-center gap-2 px-4 py-1.5 mb-5 rounded-full bg-orange-50 text-orange-600 text-xs font-bold uppercase tracking-wider">
-          <span className="w-1.5 h-1.5 rounded-full bg-orange-500" />
+        <span className="inline-flex items-center gap-2 px-4 py-1.5 mb-5 rounded-xl bg-orange-50 text-orange-600 text-xs font-bold uppercase tracking-wider">
+          <span className="w-1.5 h-1.5 rounded-xl bg-orange-500" />
           Error 404
         </span>
 
@@ -48,7 +48,7 @@ export default function NotFound() {
         <div className="flex flex-wrap justify-center gap-4">
           <Link
             to="/"
-            className="inline-flex items-center justify-center gap-2 px-7 py-3 rounded-full bg-orange-500 hover:bg-orange-600 text-white font-semibold text-sm shadow-lg shadow-orange-500/20 transition-all"
+            className="inline-flex items-center justify-center gap-2 px-7 py-3 rounded-xl bg-orange-500 hover:bg-orange-600 text-white font-semibold text-sm shadow-lg shadow-orange-500/20 transition-all"
           >
             <Home className="w-4 h-4" />
             Back to Home
@@ -56,7 +56,7 @@ export default function NotFound() {
 
           <Link
             to="/services"
-            className="inline-flex items-center justify-center gap-2 px-7 py-3 rounded-full border border-slate-200 bg-white hover:border-orange-300 hover:text-orange-500 text-[#0B1A33] font-semibold text-sm transition-all"
+            className="inline-flex items-center justify-center gap-2 px-7 py-3 rounded-xl border border-slate-200 bg-white hover:border-orange-300 hover:text-orange-500 text-[#0B1A33] font-semibold text-sm transition-all"
           >
             Explore Services
             <ArrowRight className="w-4 h-4" />

@@ -72,7 +72,7 @@ export default function Testimonials() {
                 </div>
 
                 <div className="pt-5 border-t border-slate-100 flex items-center gap-3">
-                  <div className="w-12 h-12 rounded-full bg-orange-100 text-orange-600 flex items-center justify-center font-bold text-lg">
+                  <div className="w-12 h-12 rounded-xl bg-orange-100 text-orange-600 flex items-center justify-center font-bold text-lg">
                     {testimonial.name.charAt(0)}
                   </div>
 

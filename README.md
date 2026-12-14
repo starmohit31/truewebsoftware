@@ -1,4 +1,5 @@
-# TrueWebSoftware
+
+# True Web Software
 
 A complete multi-page React.js + Tailwind CSS recreation of [TrueWebSoftware.in](https://www.TrueWebSoftware.in/).
 
@@ -82,12 +83,12 @@ Open http://localhost:5173
 
 The Services section now links to six dedicated service detail routes:
 
+- `/services/ai-seo-geo`
 - `/services/website-development`
 - `/services/mobile-app-development`
 - `/services/ai-marketing-solutions`
 - `/services/seo-content-marketing`
 - `/services/paid-advertising`
-- `/services/saas-development`
 
 Service content is maintained in `src/data/services.js` and rendered by `src/pages/ServiceDetail.jsx`. The pages reuse the existing header, footer, button component, typography, navy/orange palette, spacing and animation classes. The deployment workflow copies `dist/index.html` to `dist/404.html` so GitHub Pages can serve client-side nested routes on direct visits and refreshes.
 

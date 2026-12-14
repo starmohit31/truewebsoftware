@@ -68,12 +68,12 @@ export default function Footer() {
                         </h4>
                         <ul className="space-y-2.5">
                             {[
+                                { label: 'AI SEO & GEO', to: '/services/ai-seo-geo' },
                                 { label: 'Website Development', to: '/services/website-development' },
                                 { label: 'Mobile App Development', to: '/services/mobile-app-development' },
                                 { label: 'AI Marketing Solutions', to: '/services/ai-marketing-solutions' },
                                 { label: 'SEO & Content Marketing', to: '/services/seo-content-marketing' },
                                 { label: 'Paid Advertising', to: '/services/paid-advertising' },
-                                { label: 'SaaS Development', to: '/services/saas-development' },
                             ].map((service) => (
                                 <li key={service.to}>
                                     <Link to={service.to} className="text-white/60 hover:text-orange-400 text-sm transition-colors">

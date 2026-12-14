@@ -30,13 +30,13 @@ function SectionIntro({ eyebrow, title, description, light = false }) {
   return (
     <div className="max-w-3xl mx-auto text-center mb-12">
       <span
-        className={`inline-flex items-center gap-2 px-4 py-1.5 mb-4 rounded-full text-xs font-bold uppercase tracking-wider ${
+        className={`inline-flex items-center gap-2 px-4 py-1.5 mb-4 rounded-xl text-xs font-bold uppercase tracking-wider ${
           light
             ? 'bg-orange-500/15 text-orange-300 border border-orange-400/20'
             : 'bg-orange-50 text-orange-600'
         }`}
       >
-        <span className="w-1.5 h-1.5 rounded-full bg-orange-500" />
+        <span className="w-1.5 h-1.5 rounded-xl bg-orange-500" />
         {eyebrow}
       </span>
 
@@ -117,7 +117,7 @@ function ServiceDetailContent({ service }) {
 
     return () => {
       document.title =
-        'TrueWebSoftware | AI-Powered Digital Marketing & SaaS Solutions'
+        'TrueWebSoftware | AI-Powered Digital Marketing & Web Development'
     }
   }, [service])
 
@@ -134,7 +134,7 @@ function ServiceDetailContent({ service }) {
       <section className="py-20 bg-[#F8FAFC]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
           <div className="reveal">
-            <span className="inline-block px-4 py-1.5 mb-4 text-xs font-bold tracking-wider uppercase rounded-full bg-orange-500 text-white">
+            <span className="inline-block px-4 py-1.5 mb-4 text-xs font-bold tracking-wider uppercase rounded-xl bg-orange-500 text-white">
               OVERVIEW
             </span>
 
@@ -187,7 +187,7 @@ function ServiceDetailContent({ service }) {
                 key={title}
                 className="group relative bg-white rounded-2xl p-7 border border-slate-100 shadow-sm hover:shadow-xl hover:border-orange-100 transition-all duration-300 overflow-hidden card-hover reveal"
               >
-                <div className="absolute -top-6 -right-6 w-28 h-28 rounded-full bg-orange-50 group-hover:bg-orange-100/80 transition-colors" />
+                <div className="absolute -top-6 -right-6 w-28 h-28 rounded-xl bg-orange-50 group-hover:bg-orange-100/80 transition-colors" />
 
                 <div className="relative">
                   <div className="w-12 h-12 rounded-xl bg-orange-500 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform shadow-md shadow-orange-500/20">
@@ -286,7 +286,7 @@ function ServiceDetailContent({ service }) {
 
       {/* Why Choose Us */}
       <section className="py-20 bg-[#0B1A33] relative overflow-hidden">
-        <div className="absolute w-72 h-72 bg-orange-500/10 blur-3xl rounded-full -right-20 -top-20" />
+        <div className="absolute w-72 h-72 bg-orange-500/10 blur-3xl rounded-xl -right-20 -top-20" />
 
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionIntro
@@ -330,8 +330,8 @@ function ServiceDetailContent({ service }) {
                 className="group rounded-2xl p-6 border border-slate-100 bg-[#F8FAFC] hover:bg-white hover:shadow-xl transition-all card-hover reveal"
               >
                 <div className="h-36 rounded-xl bg-gradient-to-br from-[#0B1A33] to-[#1E3A5F] flex items-center justify-center mb-5 relative overflow-hidden">
-                  <div className="absolute w-40 h-40 rounded-full border border-white/10" />
-                  <div className="absolute w-28 h-28 rounded-full border border-orange-400/20" />
+                  <div className="absolute w-40 h-40 rounded-xl border border-white/10" />
+                  <div className="absolute w-28 h-28 rounded-xl border border-orange-400/20" />
 
                   <div className="w-14 h-14 rounded-2xl bg-orange-500 flex items-center justify-center shadow-lg shadow-orange-500/30">
                     <Globe className="w-7 h-7 text-white" />
@@ -407,10 +407,10 @@ function ServiceDetailContent({ service }) {
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="rounded-3xl bg-[#0B1A33] px-7 py-12 sm:px-12 sm:py-14 text-center relative overflow-hidden">
-            <div className="absolute w-64 h-64 rounded-full bg-orange-500/10 blur-3xl -top-28 -right-16" />
+            <div className="absolute w-64 h-64 rounded-xl bg-orange-500/10 blur-3xl -top-28 -right-16" />
 
             <div className="relative max-w-2xl mx-auto">
-              <span className="inline-block px-4 py-1.5 mb-4 rounded-full bg-orange-500/15 border border-orange-400/20 text-orange-300 text-xs font-bold tracking-wider uppercase">
+              <span className="inline-block px-4 py-1.5 mb-4 rounded-xl bg-orange-500/15 border border-orange-400/20 text-orange-300 text-xs font-bold tracking-wider uppercase">
                 Let's build something useful
               </span>
 

@@ -30,7 +30,7 @@ export default function About() {
                 True Web Software is a digital marketing and software development agency based in Ghaziabad, India. We help startups, small businesses, and growing companies strengthen their digital presence through custom web solutions, AI-powered marketing strategies, and technology-driven services.
               </p>
               <p className="text-slate-600 mb-6 leading-relaxed">
-                Our team brings together development expertise, creative thinking, and digital marketing knowledge to build websites, mobile applications, SaaS platforms, and marketing campaigns aligned with business goals. From developing your digital platform to attracting potential customers, we focus on creating practical solutions that support long-term business growth.
+                Our team brings together development expertise, creative thinking, and digital marketing knowledge to build websites, mobile applications, AI SEO & GEO, and marketing campaigns aligned with business goals. From developing your digital platform to attracting potential customers, we focus on creating practical solutions that support long-term business growth.
               </p>
               <div className="grid grid-cols-2 gap-3 mb-8">
                 {['100% Customized Solutions', 'Affordable for Startups', 'Result-Driven Approach', '24/7 Support'].map((item) => (

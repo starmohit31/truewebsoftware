@@ -112,7 +112,7 @@ export default function Contact() {
               <div className="bg-white rounded-3xl border border-slate-100 shadow-xl p-6 sm:p-8">
                 {submitted ? (
                   <div className="text-center py-16 animate-scale-in">
-                    <div className="w-16 h-16 rounded-full bg-green-100 flex items-center justify-center mx-auto mb-4">
+                    <div className="w-16 h-16 rounded-xl bg-green-100 flex items-center justify-center mx-auto mb-4">
                       <CheckCircle2 className="w-9 h-9 text-green-500" />
                     </div>
                     <h3 className="text-2xl font-bold text-[#0B1A33] mb-2">Message Sent!</h3>
