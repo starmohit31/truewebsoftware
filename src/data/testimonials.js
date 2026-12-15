@@ -1,39 +1,33 @@
 
 export const testimonials = [
   {
-    name: 'BeBoB Design',
+    name: 'QBAR Insights',
     role: 'Business Owner',
-    location: 'Netherlands',
-    text: 'The team understood our business requirements and created a professional website with a clean design and smooth user experience. The overall development process was well organized.',
+    location: 'Fremont, CA, United States',
+    text: 'Webxplore Technologies has been doing SEO work for the last two years for our company. We rank on the first page of the google search for essential keywords. Every month, we are making good progress on ranking for other keywords too. I would highly recommend them to any business that wants to rank higher for a reasonable price.',
   },
   {
-    name: 'Client Two',
-    role: 'Startup Founder',
-    location: 'United Kingdom',
-    text: 'We needed a mobile application that was easy to use and aligned with our business needs. The team helped us turn our requirements into a functional mobile experience.',
+    name: 'Tropicool Coldrooms Sales',
+    role: 'Business Owner',
+    location: 'Brisbane, Australia',
+    text: 'We engaged WebXplore in the beginning to do our SEO for our business. They are responsive, quick and easy to deal with despite the time difference. We thus engaged them to create a brand new website for our new business. Once again, I am pleased with the results and their professionalism in the whole web creation process. Website is beautiful and of course, WebXplore is also doing the SEO for our new business!',
   },
   {
-    name: 'Client Three',
-    role: 'Marketing Manager',
-    location: 'United Arab Emirates',
-    text: 'The AI-powered workflow helped us organize customer enquiries and reduce repetitive manual tasks. It gave our team a more structured way to manage incoming leads.',
+    name: 'LAIN S.R.L.',
+    role: 'Business Owner',
+    location: 'Borgo San Dalmazzo (Cuneo), Italy',
+    text: 'I found Webxplore Technologies on the web, they proposed me a very good and cheap package to improve company web site SEO work, I MUST say that after just 2 months I was able to see results and our ranking for some keywords increased up to first page, I suggest this company with no hesitation, GREAT Team! Congrats',
   },
   {
-    name: 'Client Three',
-    role: 'E-commerce Business Owner',
-    location: 'USA',
-    text: 'We wanted to improve our website\'s search visibility and content structure. The SEO approach helped us identify important improvements and build a more organized online presence.',
+    name: 'Pomlao Travel',
+    role: 'Business Owner',
+    location: 'United States',
+    text: 'Last year, we hired Webxplore Technologies for Search Engine Optimization (SEO) services and the outcomes was remarkable. Within a few months, they improved ranking of our company site. Thanks !',
   },
   {
-    name: 'Client Three',
+    name: 'Gassitours Madagascar',
     role: 'Business Director',
-    location: 'Australia',
-    text: 'The campaign planning and reporting process made it easier to understand our advertising activities. We appreciated the focus on audience targeting and campaign optimization.',
-  },
-  {
-    name: 'Client Three',
-    role: 'SaaS Startup Founder',
-    location: 'United Arab Emirates',
-    text: 'The team helped us organize our software product requirements and develop the core application functionality. Their approach made the development process easier to manage.',
+    location: 'Antananarivo, Madagascar',
+    text: 'We are a tour operator based in Madagascar. A team from Webxplore Technologies contacted us to use their services for a search engine to our website. We started working last December 2022 and till now, our website has a good result to Google search. They are very proffessional and know they work well. We recommend to everyone willing to get a high rank to their business. Thanks yo Webxplore Technologies to your fascinating and proffessional skill that you put to our company',
   }
 ]
