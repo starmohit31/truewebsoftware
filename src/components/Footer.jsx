@@ -110,7 +110,18 @@ export default function Footer() {
 
             <div className="border-t border-white/10 text-center">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-white/50">
-                    <p>© 2026 True Web Software. All Rights Reserved. | Made with ❤️ in India</p>
+                    <p>
+                        © 2026 True Web Software. All Rights Reserved. | Created & Managed by{' '}
+                        <a
+                            href="https://webxploretechnologies.com"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-white/70 hover:text-orange-500 transition-colors duration-300"
+                        >
+                            Webxplore Technologies
+                        </a>{' '}
+                        | Made with ❤️ in India
+                    </p>
                 </div>
             </div>
         </footer>
