@@ -5,25 +5,12 @@ import {
   ArrowRight,
   CheckCircle2,
   ChevronDown,
-  ArrowUpRight,
   Code2,
-  Globe,
 } from 'lucide-react'
 
 import Button from '../components/Button'
 import SectionTitle from '../components/SectionTitle'
 import { services, processIcons } from '../data/services'
-
-const projectDescriptions = {
-  'Corporate Brand Site': 'A structured web presence for a business brand.',
-  'E-commerce Store': 'A shopping experience focused on product discovery and checkout.',
-  'Travel Agency Website': 'A service-led website for exploring travel offerings.',
-  'Healthcare Management App': 'A mobile product concept for healthcare workflows.',
-  'POS & Retail System': 'A retail-focused application concept.',
-  'Team Collaboration Tool': 'A SaaS product concept for team workflows.',
-  'AI Lead Generation Platform': 'A platform concept for organizing and qualifying leads.',
-  'Digital Marketing Dashboard': 'A dashboard concept for campaign visibility and reporting.',
-}
 
 // Reusable section heading
 function SectionIntro({ eyebrow, title, description, light = false }) {
@@ -161,7 +148,7 @@ function ServiceDetailContent({ service }) {
                 key={item}
                 className="flex items-center gap-4 bg-white p-5 rounded-2xl border border-slate-100 shadow-sm card-hover reveal"
               >
-                <div className="w-11 h-11 rounded-xl bg-orange-50 text-orange-500 flex items-center justify-center font-bold">
+                <div className="w-11 h-11 rounded-xl bg-orange-50 text-orange-500 flex items-center justify-center font-bold shrink-0">
                   0{index + 1}
                 </div>
 
@@ -222,13 +209,13 @@ function ServiceDetailContent({ service }) {
           />
 
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
-            {service.technologies.map(([name, detail]) => (
+            {service.technologies.map(([name, detail], index) => (
               <div
                 key={name}
-                className="bg-white rounded-2xl p-5 text-center border border-slate-100 shadow-sm card-hover reveal"
+                className="group bg-white rounded-2xl p-5 text-center border border-slate-100 shadow-sm hover:shadow-lg hover:border-orange-200 transition-all duration-300 card-hover reveal"
               >
-                <div className="w-11 h-11 mx-auto mb-3 rounded-xl bg-orange-50 text-orange-500 flex items-center justify-center">
-                  <Code2 className="w-5 h-5" />
+                <div className="w-12 h-12 mx-auto mb-3 rounded-xl bg-orange-50 text-orange-600 flex items-center justify-center font-bold text-sm group-hover:bg-orange-500 group-hover:text-white transition-colors">
+                  {name.slice(0, 2).toUpperCase()}
                 </div>
 
                 <h3 className="font-bold text-[#0B1A33] text-sm mb-1">
@@ -253,33 +240,40 @@ function ServiceDetailContent({ service }) {
             description="Every engagement is shaped around its scope, with regular checkpoints to keep decisions and delivery aligned."
           />
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-5">
-            {service.process.map(([title, description], index) => {
-              const StepIcon = processIcons[index]
+          <div className="relative">
+            {/* Desktop connecting line */}
+            <div className="hidden lg:block absolute top-11 left-[10%] right-[10%] h-0.5 bg-orange-100" />
 
-              return (
-                <div
-                  key={title}
-                  className="relative bg-[#F8FAFC] rounded-2xl p-6 border border-slate-100 reveal"
-                >
-                  <div className="flex items-center justify-between mb-5">
-                    <div className="w-11 h-11 rounded-xl bg-orange-500 text-white flex items-center justify-center">
-                      {StepIcon && <StepIcon className="w-5 h-5" />}
+            <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-5">
+              {service.process.map(([title, description], index) => {
+                const StepIcon = processIcons[index]
+
+                return (
+                  <div
+                    key={title}
+                    className="relative bg-[#F8FAFC] rounded-2xl p-6 border border-slate-100 hover:border-orange-200 hover:shadow-lg transition-all duration-300 reveal"
+                  >
+                    <div className="flex items-center justify-between mb-5">
+                      <div className="relative z-10 w-12 h-12 rounded-xl bg-orange-500 text-white flex items-center justify-center shadow-md shadow-orange-500/20">
+                        {StepIcon && <StepIcon className="w-5 h-5" />}
+                      </div>
+
+                      <span className="text-2xl font-bold text-orange-500/25">
+                        0{index + 1}
+                      </span>
                     </div>
 
-                    <span className="text-2xl font-bold text-orange-500/25">
-                      0{index + 1}
-                    </span>
+                    <h3 className="font-bold text-[#0B1A33] mb-2">
+                      {title}
+                    </h3>
+
+                    <p className="text-sm text-slate-500 leading-relaxed">
+                      {description}
+                    </p>
                   </div>
-
-                  <h3 className="font-bold text-[#0B1A33] mb-2">{title}</h3>
-
-                  <p className="text-sm text-slate-500 leading-relaxed">
-                    {description}
-                  </p>
-                </div>
-              )
-            })}
+                )
+              })}
+            </div>
           </div>
         </div>
       </section>
@@ -312,60 +306,6 @@ function ServiceDetailContent({ service }) {
           </div>
         </div>
       </section>
-
-      {/* Selected Work */}
-      {/* <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <SectionIntro
-            eyebrow="Selected work"
-            title="Ideas brought into the digital world"
-            description="Explore examples from the existing TrueWebSoftware portfolio that relate to this service."
-          />
-
-          <div className="grid md:grid-cols-3 gap-6">
-            {service.projects.map((project, index) => (
-              <Link
-                to="/portfolio"
-                key={project}
-                className="group rounded-2xl p-6 border border-slate-100 bg-[#F8FAFC] hover:bg-white hover:shadow-xl transition-all card-hover reveal"
-              >
-                <div className="h-36 rounded-xl bg-gradient-to-br from-[#0B1A33] to-[#1E3A5F] flex items-center justify-center mb-5 relative overflow-hidden">
-                  <div className="absolute w-40 h-40 rounded-xl border border-white/10" />
-                  <div className="absolute w-28 h-28 rounded-xl border border-orange-400/20" />
-
-                  <div className="w-14 h-14 rounded-2xl bg-orange-500 flex items-center justify-center shadow-lg shadow-orange-500/30">
-                    <Globe className="w-7 h-7 text-white" />
-                  </div>
-
-                  <span className="absolute bottom-3 right-4 text-[10px] tracking-widest uppercase text-white/40">
-                    Project 0{index + 1}
-                  </span>
-                </div>
-
-                <div className="flex items-center justify-between gap-3">
-                  <div>
-                    <h3 className="font-bold text-[#0B1A33] mb-1">
-                      {project}
-                    </h3>
-
-                    <p className="text-xs text-slate-500">
-                      {projectDescriptions[project]}
-                    </p>
-                  </div>
-
-                  <ArrowUpRight className="w-5 h-5 text-orange-500 shrink-0 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
-                </div>
-              </Link>
-            ))}
-          </div>
-
-          <div className="text-center mt-9">
-            <Button to="/portfolio" variant="outline">
-              Explore Portfolio <ArrowRight className="w-4 h-4" />
-            </Button>
-          </div>
-        </div>
-      </section> */}
 
       {/* FAQs */}
       <section className="py-20 bg-[#F8FAFC]">
@@ -428,7 +368,7 @@ function ServiceDetailContent({ service }) {
                 </Button>
 
                 <Button
-                  href="tel:+918090212521"
+                  href="tel:+919871734368"
                   variant="ghost"
                   size="lg"
                   className="border border-white/20"
