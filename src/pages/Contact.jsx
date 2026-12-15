@@ -195,6 +195,38 @@ export default function Contact() {
           </div>
         </div>
       </section>
+
+      {/* Google Maps Location */}
+      <section className="py-16 bg-[#F8FAFC]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-8">
+            <span className="inline-block px-5 py-1.5 text-xs font-bold uppercase tracking-wider rounded-xl bg-orange-500 text-white">
+              Find Us
+            </span>
+
+            <h2 className="text-3xl font-bold text-[#0B1A33] mt-2">
+              Visit Our Office
+            </h2>
+
+            <p className="text-slate-500 mt-3">
+              Find our office in Nehru Nagar, Ghaziabad.
+            </p>
+          </div>
+
+          <div className="rounded-3xl overflow-hidden border border-slate-200 shadow-lg">
+            <iframe
+              title="TrueWebSoftware Office Location"
+              src="https://www.google.com/maps?q=III%20H-198%2C%20Second%20Floor%2C%20Office%20No.%202%2C%20Rakesh%20Marg%2C%20Nehru%20Nagar%2C%20Ghaziabad%20201001&output=embed"
+              width="100%"
+              height="420"
+              style={{ border: 0 }}
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              allowFullScreen
+            />
+          </div>
+        </div>
+      </section>
     </>
   )
 }
