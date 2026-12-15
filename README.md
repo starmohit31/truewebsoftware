@@ -3,7 +3,7 @@
 
 A complete multi-page React.js + Tailwind CSS recreation of [TrueWebSoftware.in](https://www.TrueWebSoftware.in/).
 
-## Tech Stack
+## Tech Stacks
 
 - `tailwind.config.js` – theme colors, animations
 - `postcss.config.js` – PostCSS + Tailwind
