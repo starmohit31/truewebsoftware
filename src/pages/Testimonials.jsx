@@ -1,6 +1,6 @@
 
 import { useEffect } from 'react'
-import { ArrowRight, Quote, Star, MapPin } from 'lucide-react'
+import { ArrowRight, Quote, Star, MapPin, Shield, Globe } from 'lucide-react'
 import Button from '../components/Button'
 import { testimonials } from '../data/testimonials'
 import SectionTitle from '../components/SectionTitle'
@@ -16,13 +16,14 @@ export default function Testimonials() {
     if (description) {
       description.setAttribute(
         'content',
-        'Read client feedback about working with TrueWebSoftware on websites, applications and digital solutions.'
+        'Read client feedback about websites, applications and digital solutions delivered by TrueWebSoftware.'
       )
     }
   }, [])
 
   return (
     <>
+      {/* HERO */}
       <section className="bg-navy-950 py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <SectionTitle
@@ -38,80 +39,114 @@ export default function Testimonials() {
         </div>
       </section>
 
-      <section className="py-20 bg-[#F8FAFC]">
-        <div className="max-w-7xl mx-auto px-4">
+      {/* TESTIMONIALS */}
+      <section className="py-16 sm:py-20 bg-[#F8FAFC]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+          {/* Section Heading */}
           <div className="text-center mb-12">
-            <span className="text-xs font-bold uppercase tracking-wider text-orange-600">
-              Testimonials
+            <span className="inline-block px-5 py-1.5 text-xs font-bold uppercase tracking-wider rounded-xl bg-orange-500 text-white">
+              TESTIMONIALS
             </span>
 
-            <h2 className="text-3xl sm:text-4xl font-bold text-[#0B1A33] mt-3">
+            <h2 className="text-3xl sm:text-4xl font-bold text-[#0B1A33] mt-4 mb-2">
               Feedback From Our Clients
             </h2>
+
+            <p className="text-sm text-slate-500 max-w-2xl mx-auto">
+              Don't just take our word for it. Explore the experiences shared by clients who have worked with our team.
+            </p>
           </div>
 
-          <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-6">
+          {/* Testimonial Cards */}
+          <div className="grid sm:grid-cols-2 xl:grid-cols-3 gap-6">
             {testimonials.map((testimonial, index) => (
               <article
-                key={testimonial.name}
-                className="bg-white rounded-2xl border border-slate-100 p-8 shadow-sm hover:shadow-xl transition-all duration-300"
+                key={`${testimonial.name}-${index}`}
+                className="relative bg-white rounded-2xl border border-slate-100 p-6 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300 flex flex-col"
               >
-                <Quote className="w-9 h-9 text-orange-300 mb-5" />
+                {/* Quote Icon */}
+                <div className="flex items-center justify-between mb-4">
+                  <Quote className="w-8 h-8 text-orange-300" />
 
-                <p className="text-slate-600 leading-relaxed">
+                  <span className="text-xs font-bold text-orange-500 bg-orange-50 px-3 py-1 rounded-full">
+                    {String(index + 1).padStart(2, '0')}
+                  </span>
+                </div>
+
+                {/* Review */}
+                <p className="text-sm text-slate-600 leading-relaxed flex-grow">
                   "{testimonial.text}"
                 </p>
 
-                <div className="flex gap-1 mt-6 mb-5">
+                {/* Stars */}
+                <div className="flex gap-1 mt-5 mb-5">
                   {[1, 2, 3, 4, 5].map((star) => (
                     <Star
                       key={star}
-                      className="w-4 h-4 text-orange-400 fill-orange-400"
+                      className="w-4 h-4 text-yellow-400 fill-yellow-400"
                     />
                   ))}
                 </div>
 
-                <div className="pt-5 border-t border-slate-100 flex items-center gap-3">
-                  <div className="w-12 h-12 rounded-xl bg-orange-100 text-orange-600 flex items-center justify-center font-bold text-lg">
-                    {testimonial.name.charAt(0)}
+                {/* Client Details */}
+                <div className="pt-4 border-t border-slate-100 flex items-center gap-3">
+                  <div className="w-11 h-11 shrink-0 rounded-full bg-orange-100 border-2 border-orange-300 text-orange-600 flex items-center justify-center font-bold text-lg shadow-sm">
+                    {testimonial.name.charAt(0).toUpperCase()}
                   </div>
 
-                  <div>
-                    {/* <h3 className="font-bold text-[#0B1A33]">
+                  <div className="min-w-0">
+                    <h3 className="font-bold text-sm text-[#0B1A33]">
                       {testimonial.name}
-                    </h3> */}
+                    </h3>
 
-                    <p className="text-sm text-slate-500">
+                    <p className="text-xs text-slate-500 mt-0.5">
                       {testimonial.role}
                     </p>
 
                     <p className="text-xs text-slate-400 flex items-center gap-1 mt-1">
-                      <MapPin className="w-3 h-3" />
+                      <MapPin className="w-3 h-3 text-orange-500 shrink-0" />
                       {testimonial.location}
                     </p>
                   </div>
-
-                  <span className="ml-auto text-xs font-bold text-orange-500">
-                    0{index + 1}
-                  </span>
                 </div>
               </article>
             ))}
           </div>
 
-          <div className="mt-16 rounded-3xl bg-[#0B1A33] p-10 sm:p-14 text-center">
-            <h2 className="text-3xl font-bold text-white mb-4">
+          {/* Trust Indicators */}
+          <div className="flex flex-wrap justify-center gap-3 mt-10">
+            <div className="flex items-center gap-2 px-4 py-2 bg-white rounded-full border border-slate-100 shadow-sm text-sm text-slate-600">
+              <Shield className="w-4 h-4 text-orange-500" />
+              500+ Happy Clients
+            </div>
+
+            <div className="flex items-center gap-2 px-4 py-2 bg-white rounded-full border border-slate-100 shadow-sm text-sm text-slate-600">
+              <Star className="w-4 h-4 text-orange-500 fill-orange-500" />
+              4.9/5 Average Rating
+            </div>
+
+            <div className="flex items-center gap-2 px-4 py-2 bg-white rounded-full border border-slate-100 shadow-sm text-sm text-slate-600">
+              <Globe className="w-4 h-4 text-orange-500" />
+              Pan India Service
+            </div>
+          </div>
+
+          {/* CTA */}
+          <div className="mt-14 rounded-3xl bg-[#0B1A33] p-8 sm:p-12 text-center">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white mb-4">
               Ready to Build Something Together?
             </h2>
 
-            <p className="text-white/60 mb-8">
-              Tell us about your project and let's discuss how we can help.
+            <p className="text-white/60 text-sm sm:text-base mb-8 max-w-xl mx-auto">
+              Tell us about your project and let's discuss how we can help your business grow with the right digital solutions.
             </p>
 
             <Button to="/contact" size="lg">
               Contact Us <ArrowRight className="w-4 h-4" />
             </Button>
           </div>
+
         </div>
       </section>
     </>
