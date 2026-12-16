@@ -49,6 +49,7 @@ export default function Footer() {
                                 { label: 'Services', to: '/services' },
                                 { label: 'Portfolio', to: '/portfolio' },
                                 { label: 'Career', to: '/career' },
+                                { label: 'Blog', to: '/blog' },
                                 { label: 'Contact', to: '/contact' },
                             ].map((link) => (
                                 <li key={link.to}>
